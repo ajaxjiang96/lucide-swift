@@ -3,8 +3,8 @@
 //  LucideSwift
 //
 //  Auto-generated from Lucide Icons using SVGPath
-//  Library Version: 0.9.39
-//  Lucide Icons Version: 1.82.0
+//  Library Version: 0.9.40
+//  Lucide Icons Version: 1.83.0
 //  Lucide Lab Version: 34b6526d0a67bbe67b8a54b9b101018b1377ef28
 //  DO NOT EDIT MANUALLY
 //
@@ -159,6 +159,7 @@ public enum LucideIconName: String, CaseIterable {
     case badgeTurkishLira
     case badgeX
     case baggageClaim
+    case balcony
     case ballWave
     case balloon
     case ban
@@ -271,6 +272,7 @@ public enum LucideIconName: String, CaseIterable {
     case boxDashed
     case boxes
     case boxesLinked
+    case boxingGlove
     case braces
     case bracesSigma
     case brackets
@@ -418,6 +420,7 @@ public enum LucideIconName: String, CaseIterable {
     case chevronUp
     case chevronsDown
     case chevronsDownUp
+    case chevronsDownUpOffset
     case chevronsFromAxisDashedHorizontal
     case chevronsFromAxisDashedVertical
     case chevronsFromAxisHorizontal
@@ -427,6 +430,7 @@ public enum LucideIconName: String, CaseIterable {
     case chevronsLeftRightEllipsis
     case chevronsRight
     case chevronsRightLeft
+    case chevronsRightLeftOffset
     case chevronsToAxisDashedHorizontal
     case chevronsToAxisDashedVertical
     case chevronsToAxisHorizontal
@@ -1189,6 +1193,7 @@ public enum LucideIconName: String, CaseIterable {
     case mailPlus
     case mailQuestionMark
     case mailSearch
+    case mailSend
     case mailX
     case mailbox
     case mails
@@ -1830,6 +1835,15 @@ public enum LucideIconName: String, CaseIterable {
     case squareStop
     case squareTerminal
     case squareText
+    case squareTextAlignBottomCenter
+    case squareTextAlignBottomLeft
+    case squareTextAlignBottomRight
+    case squareTextAlignMiddleCenter
+    case squareTextAlignMiddleLeft
+    case squareTextAlignMiddleRight
+    case squareTextAlignTopCenter
+    case squareTextAlignTopLeft
+    case squareTextAlignTopRight
     case squareUser
     case squareUserRound
     case squareX
@@ -1840,6 +1854,8 @@ public enum LucideIconName: String, CaseIterable {
     case squircle
     case squircleDashed
     case squirrel
+    case stairsArrowDownLeft
+    case stairsArrowUpRight
     case stamp
     case star
     case starCheck
@@ -2433,6 +2449,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BadgeX.combinedPath
         case .baggageClaim:
             return LucideIcon_BaggageClaim.combinedPath
+        case .balcony:
+            return LucideIcon_Balcony.combinedPath
         case .ballWave:
             return LucideIcon_BallWave.combinedPath
         case .balloon:
@@ -2657,6 +2675,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Boxes.combinedPath
         case .boxesLinked:
             return LucideIcon_BoxesLinked.combinedPath
+        case .boxingGlove:
+            return LucideIcon_BoxingGlove.combinedPath
         case .braces:
             return LucideIcon_Braces.combinedPath
         case .bracesSigma:
@@ -2951,6 +2971,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ChevronsDown.combinedPath
         case .chevronsDownUp:
             return LucideIcon_ChevronsDownUp.combinedPath
+        case .chevronsDownUpOffset:
+            return LucideIcon_ChevronsDownUpOffset.combinedPath
         case .chevronsFromAxisDashedHorizontal:
             return LucideIcon_ChevronsFromAxisDashedHorizontal.combinedPath
         case .chevronsFromAxisDashedVertical:
@@ -2969,6 +2991,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ChevronsRight.combinedPath
         case .chevronsRightLeft:
             return LucideIcon_ChevronsRightLeft.combinedPath
+        case .chevronsRightLeftOffset:
+            return LucideIcon_ChevronsRightLeftOffset.combinedPath
         case .chevronsToAxisDashedHorizontal:
             return LucideIcon_ChevronsToAxisDashedHorizontal.combinedPath
         case .chevronsToAxisDashedVertical:
@@ -4493,6 +4517,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_MailQuestionMark.combinedPath
         case .mailSearch:
             return LucideIcon_MailSearch.combinedPath
+        case .mailSend:
+            return LucideIcon_MailSend.combinedPath
         case .mailX:
             return LucideIcon_MailX.combinedPath
         case .mailbox:
@@ -5775,6 +5801,24 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_SquareTerminal.combinedPath
         case .squareText:
             return LucideIcon_SquareText.combinedPath
+        case .squareTextAlignBottomCenter:
+            return LucideIcon_SquareTextAlignBottomCenter.combinedPath
+        case .squareTextAlignBottomLeft:
+            return LucideIcon_SquareTextAlignBottomLeft.combinedPath
+        case .squareTextAlignBottomRight:
+            return LucideIcon_SquareTextAlignBottomRight.combinedPath
+        case .squareTextAlignMiddleCenter:
+            return LucideIcon_SquareTextAlignMiddleCenter.combinedPath
+        case .squareTextAlignMiddleLeft:
+            return LucideIcon_SquareTextAlignMiddleLeft.combinedPath
+        case .squareTextAlignMiddleRight:
+            return LucideIcon_SquareTextAlignMiddleRight.combinedPath
+        case .squareTextAlignTopCenter:
+            return LucideIcon_SquareTextAlignTopCenter.combinedPath
+        case .squareTextAlignTopLeft:
+            return LucideIcon_SquareTextAlignTopLeft.combinedPath
+        case .squareTextAlignTopRight:
+            return LucideIcon_SquareTextAlignTopRight.combinedPath
         case .squareUser:
             return LucideIcon_SquareUser.combinedPath
         case .squareUserRound:
@@ -5795,6 +5839,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_SquircleDashed.combinedPath
         case .squirrel:
             return LucideIcon_Squirrel.combinedPath
+        case .stairsArrowDownLeft:
+            return LucideIcon_StairsArrowDownLeft.combinedPath
+        case .stairsArrowUpRight:
+            return LucideIcon_StairsArrowUpRight.combinedPath
         case .stamp:
             return LucideIcon_Stamp.combinedPath
         case .star:
@@ -6689,6 +6737,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BadgeX.openPath
         case .baggageClaim:
             return LucideIcon_BaggageClaim.openPath
+        case .balcony:
+            return LucideIcon_Balcony.openPath
         case .ballWave:
             return LucideIcon_BallWave.openPath
         case .balloon:
@@ -6913,6 +6963,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Boxes.openPath
         case .boxesLinked:
             return LucideIcon_BoxesLinked.openPath
+        case .boxingGlove:
+            return LucideIcon_BoxingGlove.openPath
         case .braces:
             return LucideIcon_Braces.openPath
         case .bracesSigma:
@@ -7207,6 +7259,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ChevronsDown.openPath
         case .chevronsDownUp:
             return LucideIcon_ChevronsDownUp.openPath
+        case .chevronsDownUpOffset:
+            return LucideIcon_ChevronsDownUpOffset.openPath
         case .chevronsFromAxisDashedHorizontal:
             return LucideIcon_ChevronsFromAxisDashedHorizontal.openPath
         case .chevronsFromAxisDashedVertical:
@@ -7225,6 +7279,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ChevronsRight.openPath
         case .chevronsRightLeft:
             return LucideIcon_ChevronsRightLeft.openPath
+        case .chevronsRightLeftOffset:
+            return LucideIcon_ChevronsRightLeftOffset.openPath
         case .chevronsToAxisDashedHorizontal:
             return LucideIcon_ChevronsToAxisDashedHorizontal.openPath
         case .chevronsToAxisDashedVertical:
@@ -8749,6 +8805,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_MailQuestionMark.openPath
         case .mailSearch:
             return LucideIcon_MailSearch.openPath
+        case .mailSend:
+            return LucideIcon_MailSend.openPath
         case .mailX:
             return LucideIcon_MailX.openPath
         case .mailbox:
@@ -10031,6 +10089,24 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_SquareTerminal.openPath
         case .squareText:
             return LucideIcon_SquareText.openPath
+        case .squareTextAlignBottomCenter:
+            return LucideIcon_SquareTextAlignBottomCenter.openPath
+        case .squareTextAlignBottomLeft:
+            return LucideIcon_SquareTextAlignBottomLeft.openPath
+        case .squareTextAlignBottomRight:
+            return LucideIcon_SquareTextAlignBottomRight.openPath
+        case .squareTextAlignMiddleCenter:
+            return LucideIcon_SquareTextAlignMiddleCenter.openPath
+        case .squareTextAlignMiddleLeft:
+            return LucideIcon_SquareTextAlignMiddleLeft.openPath
+        case .squareTextAlignMiddleRight:
+            return LucideIcon_SquareTextAlignMiddleRight.openPath
+        case .squareTextAlignTopCenter:
+            return LucideIcon_SquareTextAlignTopCenter.openPath
+        case .squareTextAlignTopLeft:
+            return LucideIcon_SquareTextAlignTopLeft.openPath
+        case .squareTextAlignTopRight:
+            return LucideIcon_SquareTextAlignTopRight.openPath
         case .squareUser:
             return LucideIcon_SquareUser.openPath
         case .squareUserRound:
@@ -10051,6 +10127,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_SquircleDashed.openPath
         case .squirrel:
             return LucideIcon_Squirrel.openPath
+        case .stairsArrowDownLeft:
+            return LucideIcon_StairsArrowDownLeft.openPath
+        case .stairsArrowUpRight:
+            return LucideIcon_StairsArrowUpRight.openPath
         case .stamp:
             return LucideIcon_Stamp.openPath
         case .star:
@@ -10945,6 +11025,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BadgeX.closedPath
         case .baggageClaim:
             return LucideIcon_BaggageClaim.closedPath
+        case .balcony:
+            return LucideIcon_Balcony.closedPath
         case .ballWave:
             return LucideIcon_BallWave.closedPath
         case .balloon:
@@ -11169,6 +11251,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Boxes.closedPath
         case .boxesLinked:
             return LucideIcon_BoxesLinked.closedPath
+        case .boxingGlove:
+            return LucideIcon_BoxingGlove.closedPath
         case .braces:
             return LucideIcon_Braces.closedPath
         case .bracesSigma:
@@ -11463,6 +11547,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ChevronsDown.closedPath
         case .chevronsDownUp:
             return LucideIcon_ChevronsDownUp.closedPath
+        case .chevronsDownUpOffset:
+            return LucideIcon_ChevronsDownUpOffset.closedPath
         case .chevronsFromAxisDashedHorizontal:
             return LucideIcon_ChevronsFromAxisDashedHorizontal.closedPath
         case .chevronsFromAxisDashedVertical:
@@ -11481,6 +11567,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ChevronsRight.closedPath
         case .chevronsRightLeft:
             return LucideIcon_ChevronsRightLeft.closedPath
+        case .chevronsRightLeftOffset:
+            return LucideIcon_ChevronsRightLeftOffset.closedPath
         case .chevronsToAxisDashedHorizontal:
             return LucideIcon_ChevronsToAxisDashedHorizontal.closedPath
         case .chevronsToAxisDashedVertical:
@@ -13005,6 +13093,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_MailQuestionMark.closedPath
         case .mailSearch:
             return LucideIcon_MailSearch.closedPath
+        case .mailSend:
+            return LucideIcon_MailSend.closedPath
         case .mailX:
             return LucideIcon_MailX.closedPath
         case .mailbox:
@@ -14287,6 +14377,24 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_SquareTerminal.closedPath
         case .squareText:
             return LucideIcon_SquareText.closedPath
+        case .squareTextAlignBottomCenter:
+            return LucideIcon_SquareTextAlignBottomCenter.closedPath
+        case .squareTextAlignBottomLeft:
+            return LucideIcon_SquareTextAlignBottomLeft.closedPath
+        case .squareTextAlignBottomRight:
+            return LucideIcon_SquareTextAlignBottomRight.closedPath
+        case .squareTextAlignMiddleCenter:
+            return LucideIcon_SquareTextAlignMiddleCenter.closedPath
+        case .squareTextAlignMiddleLeft:
+            return LucideIcon_SquareTextAlignMiddleLeft.closedPath
+        case .squareTextAlignMiddleRight:
+            return LucideIcon_SquareTextAlignMiddleRight.closedPath
+        case .squareTextAlignTopCenter:
+            return LucideIcon_SquareTextAlignTopCenter.closedPath
+        case .squareTextAlignTopLeft:
+            return LucideIcon_SquareTextAlignTopLeft.closedPath
+        case .squareTextAlignTopRight:
+            return LucideIcon_SquareTextAlignTopRight.closedPath
         case .squareUser:
             return LucideIcon_SquareUser.closedPath
         case .squareUserRound:
@@ -14307,6 +14415,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_SquircleDashed.closedPath
         case .squirrel:
             return LucideIcon_Squirrel.closedPath
+        case .stairsArrowDownLeft:
+            return LucideIcon_StairsArrowDownLeft.closedPath
+        case .stairsArrowUpRight:
+            return LucideIcon_StairsArrowUpRight.closedPath
         case .stamp:
             return LucideIcon_Stamp.closedPath
         case .star:
@@ -18000,6 +18112,9 @@ public struct Lucide {
     /// Baggage Claim icon
     public static let baggageClaim: LucideShape = LucideShape(combined: LucideIcon_BaggageClaim.combinedPath, open: LucideIcon_BaggageClaim.openPath, closed: LucideIcon_BaggageClaim.closedPath)
 
+    /// Balcony icon
+    public static let balcony: LucideShape = LucideShape(combined: LucideIcon_Balcony.combinedPath, open: LucideIcon_Balcony.openPath, closed: LucideIcon_Balcony.closedPath)
+
     /// Ball Wave icon
     public static let ballWave: LucideShape = LucideShape(combined: LucideIcon_BallWave.combinedPath, open: LucideIcon_BallWave.openPath, closed: LucideIcon_BallWave.closedPath)
 
@@ -18335,6 +18450,9 @@ public struct Lucide {
 
     /// Boxes Linked icon
     public static let boxesLinked: LucideShape = LucideShape(combined: LucideIcon_BoxesLinked.combinedPath, open: LucideIcon_BoxesLinked.openPath, closed: LucideIcon_BoxesLinked.closedPath)
+
+    /// Boxing Glove icon
+    public static let boxingGlove: LucideShape = LucideShape(combined: LucideIcon_BoxingGlove.combinedPath, open: LucideIcon_BoxingGlove.openPath, closed: LucideIcon_BoxingGlove.closedPath)
 
     /// Braces icon
     public static let braces: LucideShape = LucideShape(combined: LucideIcon_Braces.combinedPath, open: LucideIcon_Braces.openPath, closed: LucideIcon_Braces.closedPath)
@@ -18777,6 +18895,9 @@ public struct Lucide {
     /// Chevrons Down Up icon
     public static let chevronsDownUp: LucideShape = LucideShape(combined: LucideIcon_ChevronsDownUp.combinedPath, open: LucideIcon_ChevronsDownUp.openPath, closed: LucideIcon_ChevronsDownUp.closedPath)
 
+    /// Chevrons Down Up Offset icon
+    public static let chevronsDownUpOffset: LucideShape = LucideShape(combined: LucideIcon_ChevronsDownUpOffset.combinedPath, open: LucideIcon_ChevronsDownUpOffset.openPath, closed: LucideIcon_ChevronsDownUpOffset.closedPath)
+
     /// Chevrons From Axis Dashed Horizontal icon
     public static let chevronsFromAxisDashedHorizontal: LucideShape = LucideShape(combined: LucideIcon_ChevronsFromAxisDashedHorizontal.combinedPath, open: LucideIcon_ChevronsFromAxisDashedHorizontal.openPath, closed: LucideIcon_ChevronsFromAxisDashedHorizontal.closedPath)
 
@@ -18803,6 +18924,9 @@ public struct Lucide {
 
     /// Chevrons Right Left icon
     public static let chevronsRightLeft: LucideShape = LucideShape(combined: LucideIcon_ChevronsRightLeft.combinedPath, open: LucideIcon_ChevronsRightLeft.openPath, closed: LucideIcon_ChevronsRightLeft.closedPath)
+
+    /// Chevrons Right Left Offset icon
+    public static let chevronsRightLeftOffset: LucideShape = LucideShape(combined: LucideIcon_ChevronsRightLeftOffset.combinedPath, open: LucideIcon_ChevronsRightLeftOffset.openPath, closed: LucideIcon_ChevronsRightLeftOffset.closedPath)
 
     /// Chevrons To Axis Dashed Horizontal icon
     public static let chevronsToAxisDashedHorizontal: LucideShape = LucideShape(combined: LucideIcon_ChevronsToAxisDashedHorizontal.combinedPath, open: LucideIcon_ChevronsToAxisDashedHorizontal.openPath, closed: LucideIcon_ChevronsToAxisDashedHorizontal.closedPath)
@@ -21090,6 +21214,9 @@ public struct Lucide {
     /// Mail Search icon
     public static let mailSearch: LucideShape = LucideShape(combined: LucideIcon_MailSearch.combinedPath, open: LucideIcon_MailSearch.openPath, closed: LucideIcon_MailSearch.closedPath)
 
+    /// Mail Send icon
+    public static let mailSend: LucideShape = LucideShape(combined: LucideIcon_MailSend.combinedPath, open: LucideIcon_MailSend.openPath, closed: LucideIcon_MailSend.closedPath)
+
     /// Mail X icon
     public static let mailX: LucideShape = LucideShape(combined: LucideIcon_MailX.combinedPath, open: LucideIcon_MailX.openPath, closed: LucideIcon_MailX.closedPath)
 
@@ -23013,6 +23140,33 @@ public struct Lucide {
     /// Square Text icon
     public static let squareText: LucideShape = LucideShape(combined: LucideIcon_SquareText.combinedPath, open: LucideIcon_SquareText.openPath, closed: LucideIcon_SquareText.closedPath)
 
+    /// Square Text Align Bottom Center icon
+    public static let squareTextAlignBottomCenter: LucideShape = LucideShape(combined: LucideIcon_SquareTextAlignBottomCenter.combinedPath, open: LucideIcon_SquareTextAlignBottomCenter.openPath, closed: LucideIcon_SquareTextAlignBottomCenter.closedPath)
+
+    /// Square Text Align Bottom Left icon
+    public static let squareTextAlignBottomLeft: LucideShape = LucideShape(combined: LucideIcon_SquareTextAlignBottomLeft.combinedPath, open: LucideIcon_SquareTextAlignBottomLeft.openPath, closed: LucideIcon_SquareTextAlignBottomLeft.closedPath)
+
+    /// Square Text Align Bottom Right icon
+    public static let squareTextAlignBottomRight: LucideShape = LucideShape(combined: LucideIcon_SquareTextAlignBottomRight.combinedPath, open: LucideIcon_SquareTextAlignBottomRight.openPath, closed: LucideIcon_SquareTextAlignBottomRight.closedPath)
+
+    /// Square Text Align Middle Center icon
+    public static let squareTextAlignMiddleCenter: LucideShape = LucideShape(combined: LucideIcon_SquareTextAlignMiddleCenter.combinedPath, open: LucideIcon_SquareTextAlignMiddleCenter.openPath, closed: LucideIcon_SquareTextAlignMiddleCenter.closedPath)
+
+    /// Square Text Align Middle Left icon
+    public static let squareTextAlignMiddleLeft: LucideShape = LucideShape(combined: LucideIcon_SquareTextAlignMiddleLeft.combinedPath, open: LucideIcon_SquareTextAlignMiddleLeft.openPath, closed: LucideIcon_SquareTextAlignMiddleLeft.closedPath)
+
+    /// Square Text Align Middle Right icon
+    public static let squareTextAlignMiddleRight: LucideShape = LucideShape(combined: LucideIcon_SquareTextAlignMiddleRight.combinedPath, open: LucideIcon_SquareTextAlignMiddleRight.openPath, closed: LucideIcon_SquareTextAlignMiddleRight.closedPath)
+
+    /// Square Text Align Top Center icon
+    public static let squareTextAlignTopCenter: LucideShape = LucideShape(combined: LucideIcon_SquareTextAlignTopCenter.combinedPath, open: LucideIcon_SquareTextAlignTopCenter.openPath, closed: LucideIcon_SquareTextAlignTopCenter.closedPath)
+
+    /// Square Text Align Top Left icon
+    public static let squareTextAlignTopLeft: LucideShape = LucideShape(combined: LucideIcon_SquareTextAlignTopLeft.combinedPath, open: LucideIcon_SquareTextAlignTopLeft.openPath, closed: LucideIcon_SquareTextAlignTopLeft.closedPath)
+
+    /// Square Text Align Top Right icon
+    public static let squareTextAlignTopRight: LucideShape = LucideShape(combined: LucideIcon_SquareTextAlignTopRight.combinedPath, open: LucideIcon_SquareTextAlignTopRight.openPath, closed: LucideIcon_SquareTextAlignTopRight.closedPath)
+
     /// Square User icon
     public static let squareUser: LucideShape = LucideShape(combined: LucideIcon_SquareUser.combinedPath, open: LucideIcon_SquareUser.openPath, closed: LucideIcon_SquareUser.closedPath)
 
@@ -23042,6 +23196,12 @@ public struct Lucide {
 
     /// Squirrel icon
     public static let squirrel: LucideShape = LucideShape(combined: LucideIcon_Squirrel.combinedPath, open: LucideIcon_Squirrel.openPath, closed: LucideIcon_Squirrel.closedPath)
+
+    /// Stairs Arrow Down Left icon
+    public static let stairsArrowDownLeft: LucideShape = LucideShape(combined: LucideIcon_StairsArrowDownLeft.combinedPath, open: LucideIcon_StairsArrowDownLeft.openPath, closed: LucideIcon_StairsArrowDownLeft.closedPath)
+
+    /// Stairs Arrow Up Right icon
+    public static let stairsArrowUpRight: LucideShape = LucideShape(combined: LucideIcon_StairsArrowUpRight.combinedPath, open: LucideIcon_StairsArrowUpRight.openPath, closed: LucideIcon_StairsArrowUpRight.closedPath)
 
     /// Stamp icon
     public static let stamp: LucideShape = LucideShape(combined: LucideIcon_Stamp.combinedPath, open: LucideIcon_Stamp.openPath, closed: LucideIcon_Stamp.closedPath)
@@ -25072,10 +25232,10 @@ public struct LucideLab {
 /// Version information for LucideSwift
 public struct LucideVersions {
     /// The version of the LucideSwift library (from git tags)
-    public static let libraryVersion = "0.9.39"
+    public static let libraryVersion = "0.9.40"
     
     /// The version of upstream Lucide Icons bundled with this release
-    public static let lucideVersion = "1.82.0"
+    public static let lucideVersion = "1.83.0"
     
     /// The version of upstream Lucide Lab icons bundled with this release
     public static let lucideLabVersion = "34b6526d0a67bbe67b8a54b9b101018b1377ef28"
