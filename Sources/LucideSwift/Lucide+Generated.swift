@@ -3,8 +3,8 @@
 //  LucideSwift
 //
 //  Auto-generated from Lucide Icons using SVGPath
-//  Library Version: 0.9.40
-//  Lucide Icons Version: 1.83.0
+//  Library Version: 0.9.41
+//  Lucide Icons Version: 1.84.0
 //  Lucide Lab Version: 34b6526d0a67bbe67b8a54b9b101018b1377ef28
 //  DO NOT EDIT MANUALLY
 //
@@ -173,7 +173,9 @@ public enum LucideIconName: String, CaseIterable {
     case banknoteX
     case barcode
     case barrel
+    case baseball
     case baseline
+    case basketball
     case bath
     case battery
     case batteryCharging
@@ -182,6 +184,7 @@ public enum LucideIconName: String, CaseIterable {
     case batteryLow
     case batteryMedium
     case batteryPlus
+    case beachBall
     case beaker
     case bean
     case beanOff
@@ -268,6 +271,7 @@ public enum LucideIconName: String, CaseIterable {
     case bottleWine
     case bowArrow
     case bowlChopsticks
+    case bowling
     case box
     case boxDashed
     case boxes
@@ -873,6 +877,8 @@ public enum LucideIconName: String, CaseIterable {
     case folderUsers
     case folderX
     case folders
+    case football
+    case footballHelmet
     case footprints
     case forklift
     case form
@@ -931,6 +937,7 @@ public enum LucideIconName: String, CaseIterable {
     case globePlus
     case globeX
     case goal
+    case golfBall
     case gpu
     case graduationCap
     case grape
@@ -1019,6 +1026,7 @@ public enum LucideIconName: String, CaseIterable {
     case houses
     case iceCreamBowl
     case iceCreamCone
+    case iceSkate
     case idCard
     case idCardLanyard
     case image
@@ -1664,6 +1672,7 @@ public enum LucideIconName: String, CaseIterable {
     case shrink
     case shrub
     case shuffle
+    case shuttlecock
     case sigma
     case signal
     case signalHigh
@@ -1912,6 +1921,7 @@ public enum LucideIconName: String, CaseIterable {
     case tableOfContents
     case tableProperties
     case tableRowsSplit
+    case tableTennis
     case tablet
     case tabletSmartphone
     case tablets
@@ -1927,6 +1937,7 @@ public enum LucideIconName: String, CaseIterable {
     case tangent
     case target
     case telescope
+    case tennisBall
     case tent
     case tentTree
     case terminal
@@ -2477,8 +2488,12 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Barcode.combinedPath
         case .barrel:
             return LucideIcon_Barrel.combinedPath
+        case .baseball:
+            return LucideIcon_Baseball.combinedPath
         case .baseline:
             return LucideIcon_Baseline.combinedPath
+        case .basketball:
+            return LucideIcon_Basketball.combinedPath
         case .bath:
             return LucideIcon_Bath.combinedPath
         case .battery:
@@ -2495,6 +2510,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BatteryMedium.combinedPath
         case .batteryPlus:
             return LucideIcon_BatteryPlus.combinedPath
+        case .beachBall:
+            return LucideIcon_BeachBall.combinedPath
         case .beaker:
             return LucideIcon_Beaker.combinedPath
         case .bean:
@@ -2667,6 +2684,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BowArrow.combinedPath
         case .bowlChopsticks:
             return LucideIcon_BowlChopsticks.combinedPath
+        case .bowling:
+            return LucideIcon_Bowling.combinedPath
         case .box:
             return LucideIcon_Box.combinedPath
         case .boxDashed:
@@ -3877,6 +3896,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_FolderX.combinedPath
         case .folders:
             return LucideIcon_Folders.combinedPath
+        case .football:
+            return LucideIcon_Football.combinedPath
+        case .footballHelmet:
+            return LucideIcon_FootballHelmet.combinedPath
         case .footprints:
             return LucideIcon_Footprints.combinedPath
         case .forklift:
@@ -3993,6 +4016,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_GlobeX.combinedPath
         case .goal:
             return LucideIcon_Goal.combinedPath
+        case .golfBall:
+            return LucideIcon_GolfBall.combinedPath
         case .gpu:
             return LucideIcon_Gpu.combinedPath
         case .graduationCap:
@@ -4169,6 +4194,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_IceCreamBowl.combinedPath
         case .iceCreamCone:
             return LucideIcon_IceCreamCone.combinedPath
+        case .iceSkate:
+            return LucideIcon_IceSkate.combinedPath
         case .idCard:
             return LucideIcon_IdCard.combinedPath
         case .idCardLanyard:
@@ -5459,6 +5486,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Shrub.combinedPath
         case .shuffle:
             return LucideIcon_Shuffle.combinedPath
+        case .shuttlecock:
+            return LucideIcon_Shuttlecock.combinedPath
         case .sigma:
             return LucideIcon_Sigma.combinedPath
         case .signal:
@@ -5955,6 +5984,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TableProperties.combinedPath
         case .tableRowsSplit:
             return LucideIcon_TableRowsSplit.combinedPath
+        case .tableTennis:
+            return LucideIcon_TableTennis.combinedPath
         case .tablet:
             return LucideIcon_Tablet.combinedPath
         case .tabletSmartphone:
@@ -5985,6 +6016,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Target.combinedPath
         case .telescope:
             return LucideIcon_Telescope.combinedPath
+        case .tennisBall:
+            return LucideIcon_TennisBall.combinedPath
         case .tent:
             return LucideIcon_Tent.combinedPath
         case .tentTree:
@@ -6765,8 +6798,12 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Barcode.openPath
         case .barrel:
             return LucideIcon_Barrel.openPath
+        case .baseball:
+            return LucideIcon_Baseball.openPath
         case .baseline:
             return LucideIcon_Baseline.openPath
+        case .basketball:
+            return LucideIcon_Basketball.openPath
         case .bath:
             return LucideIcon_Bath.openPath
         case .battery:
@@ -6783,6 +6820,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BatteryMedium.openPath
         case .batteryPlus:
             return LucideIcon_BatteryPlus.openPath
+        case .beachBall:
+            return LucideIcon_BeachBall.openPath
         case .beaker:
             return LucideIcon_Beaker.openPath
         case .bean:
@@ -6955,6 +6994,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BowArrow.openPath
         case .bowlChopsticks:
             return LucideIcon_BowlChopsticks.openPath
+        case .bowling:
+            return LucideIcon_Bowling.openPath
         case .box:
             return LucideIcon_Box.openPath
         case .boxDashed:
@@ -8165,6 +8206,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_FolderX.openPath
         case .folders:
             return LucideIcon_Folders.openPath
+        case .football:
+            return LucideIcon_Football.openPath
+        case .footballHelmet:
+            return LucideIcon_FootballHelmet.openPath
         case .footprints:
             return LucideIcon_Footprints.openPath
         case .forklift:
@@ -8281,6 +8326,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_GlobeX.openPath
         case .goal:
             return LucideIcon_Goal.openPath
+        case .golfBall:
+            return LucideIcon_GolfBall.openPath
         case .gpu:
             return LucideIcon_Gpu.openPath
         case .graduationCap:
@@ -8457,6 +8504,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_IceCreamBowl.openPath
         case .iceCreamCone:
             return LucideIcon_IceCreamCone.openPath
+        case .iceSkate:
+            return LucideIcon_IceSkate.openPath
         case .idCard:
             return LucideIcon_IdCard.openPath
         case .idCardLanyard:
@@ -9747,6 +9796,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Shrub.openPath
         case .shuffle:
             return LucideIcon_Shuffle.openPath
+        case .shuttlecock:
+            return LucideIcon_Shuttlecock.openPath
         case .sigma:
             return LucideIcon_Sigma.openPath
         case .signal:
@@ -10243,6 +10294,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TableProperties.openPath
         case .tableRowsSplit:
             return LucideIcon_TableRowsSplit.openPath
+        case .tableTennis:
+            return LucideIcon_TableTennis.openPath
         case .tablet:
             return LucideIcon_Tablet.openPath
         case .tabletSmartphone:
@@ -10273,6 +10326,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Target.openPath
         case .telescope:
             return LucideIcon_Telescope.openPath
+        case .tennisBall:
+            return LucideIcon_TennisBall.openPath
         case .tent:
             return LucideIcon_Tent.openPath
         case .tentTree:
@@ -11053,8 +11108,12 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Barcode.closedPath
         case .barrel:
             return LucideIcon_Barrel.closedPath
+        case .baseball:
+            return LucideIcon_Baseball.closedPath
         case .baseline:
             return LucideIcon_Baseline.closedPath
+        case .basketball:
+            return LucideIcon_Basketball.closedPath
         case .bath:
             return LucideIcon_Bath.closedPath
         case .battery:
@@ -11071,6 +11130,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BatteryMedium.closedPath
         case .batteryPlus:
             return LucideIcon_BatteryPlus.closedPath
+        case .beachBall:
+            return LucideIcon_BeachBall.closedPath
         case .beaker:
             return LucideIcon_Beaker.closedPath
         case .bean:
@@ -11243,6 +11304,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BowArrow.closedPath
         case .bowlChopsticks:
             return LucideIcon_BowlChopsticks.closedPath
+        case .bowling:
+            return LucideIcon_Bowling.closedPath
         case .box:
             return LucideIcon_Box.closedPath
         case .boxDashed:
@@ -12453,6 +12516,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_FolderX.closedPath
         case .folders:
             return LucideIcon_Folders.closedPath
+        case .football:
+            return LucideIcon_Football.closedPath
+        case .footballHelmet:
+            return LucideIcon_FootballHelmet.closedPath
         case .footprints:
             return LucideIcon_Footprints.closedPath
         case .forklift:
@@ -12569,6 +12636,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_GlobeX.closedPath
         case .goal:
             return LucideIcon_Goal.closedPath
+        case .golfBall:
+            return LucideIcon_GolfBall.closedPath
         case .gpu:
             return LucideIcon_Gpu.closedPath
         case .graduationCap:
@@ -12745,6 +12814,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_IceCreamBowl.closedPath
         case .iceCreamCone:
             return LucideIcon_IceCreamCone.closedPath
+        case .iceSkate:
+            return LucideIcon_IceSkate.closedPath
         case .idCard:
             return LucideIcon_IdCard.closedPath
         case .idCardLanyard:
@@ -14035,6 +14106,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Shrub.closedPath
         case .shuffle:
             return LucideIcon_Shuffle.closedPath
+        case .shuttlecock:
+            return LucideIcon_Shuttlecock.closedPath
         case .sigma:
             return LucideIcon_Sigma.closedPath
         case .signal:
@@ -14531,6 +14604,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TableProperties.closedPath
         case .tableRowsSplit:
             return LucideIcon_TableRowsSplit.closedPath
+        case .tableTennis:
+            return LucideIcon_TableTennis.closedPath
         case .tablet:
             return LucideIcon_Tablet.closedPath
         case .tabletSmartphone:
@@ -14561,6 +14636,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Target.closedPath
         case .telescope:
             return LucideIcon_Telescope.closedPath
+        case .tennisBall:
+            return LucideIcon_TennisBall.closedPath
         case .tent:
             return LucideIcon_Tent.closedPath
         case .tentTree:
@@ -18154,8 +18231,14 @@ public struct Lucide {
     /// Barrel icon
     public static let barrel: LucideShape = LucideShape(combined: LucideIcon_Barrel.combinedPath, open: LucideIcon_Barrel.openPath, closed: LucideIcon_Barrel.closedPath)
 
+    /// Baseball icon
+    public static let baseball: LucideShape = LucideShape(combined: LucideIcon_Baseball.combinedPath, open: LucideIcon_Baseball.openPath, closed: LucideIcon_Baseball.closedPath)
+
     /// Baseline icon
     public static let baseline: LucideShape = LucideShape(combined: LucideIcon_Baseline.combinedPath, open: LucideIcon_Baseline.openPath, closed: LucideIcon_Baseline.closedPath)
+
+    /// Basketball icon
+    public static let basketball: LucideShape = LucideShape(combined: LucideIcon_Basketball.combinedPath, open: LucideIcon_Basketball.openPath, closed: LucideIcon_Basketball.closedPath)
 
     /// Bath icon
     public static let bath: LucideShape = LucideShape(combined: LucideIcon_Bath.combinedPath, open: LucideIcon_Bath.openPath, closed: LucideIcon_Bath.closedPath)
@@ -18180,6 +18263,9 @@ public struct Lucide {
 
     /// Battery Plus icon
     public static let batteryPlus: LucideShape = LucideShape(combined: LucideIcon_BatteryPlus.combinedPath, open: LucideIcon_BatteryPlus.openPath, closed: LucideIcon_BatteryPlus.closedPath)
+
+    /// Beach Ball icon
+    public static let beachBall: LucideShape = LucideShape(combined: LucideIcon_BeachBall.combinedPath, open: LucideIcon_BeachBall.openPath, closed: LucideIcon_BeachBall.closedPath)
 
     /// Beaker icon
     public static let beaker: LucideShape = LucideShape(combined: LucideIcon_Beaker.combinedPath, open: LucideIcon_Beaker.openPath, closed: LucideIcon_Beaker.closedPath)
@@ -18438,6 +18524,9 @@ public struct Lucide {
 
     /// Bowl Chopsticks icon
     public static let bowlChopsticks: LucideShape = LucideShape(combined: LucideIcon_BowlChopsticks.combinedPath, open: LucideIcon_BowlChopsticks.openPath, closed: LucideIcon_BowlChopsticks.closedPath)
+
+    /// Bowling icon
+    public static let bowling: LucideShape = LucideShape(combined: LucideIcon_Bowling.combinedPath, open: LucideIcon_Bowling.openPath, closed: LucideIcon_Bowling.closedPath)
 
     /// Box icon
     public static let box: LucideShape = LucideShape(combined: LucideIcon_Box.combinedPath, open: LucideIcon_Box.openPath, closed: LucideIcon_Box.closedPath)
@@ -20254,6 +20343,12 @@ public struct Lucide {
     /// Folders icon
     public static let folders: LucideShape = LucideShape(combined: LucideIcon_Folders.combinedPath, open: LucideIcon_Folders.openPath, closed: LucideIcon_Folders.closedPath)
 
+    /// Football icon
+    public static let football: LucideShape = LucideShape(combined: LucideIcon_Football.combinedPath, open: LucideIcon_Football.openPath, closed: LucideIcon_Football.closedPath)
+
+    /// Football Helmet icon
+    public static let footballHelmet: LucideShape = LucideShape(combined: LucideIcon_FootballHelmet.combinedPath, open: LucideIcon_FootballHelmet.openPath, closed: LucideIcon_FootballHelmet.closedPath)
+
     /// Footprints icon
     public static let footprints: LucideShape = LucideShape(combined: LucideIcon_Footprints.combinedPath, open: LucideIcon_Footprints.openPath, closed: LucideIcon_Footprints.closedPath)
 
@@ -20427,6 +20522,9 @@ public struct Lucide {
 
     /// Goal icon
     public static let goal: LucideShape = LucideShape(combined: LucideIcon_Goal.combinedPath, open: LucideIcon_Goal.openPath, closed: LucideIcon_Goal.closedPath)
+
+    /// Golf Ball icon
+    public static let golfBall: LucideShape = LucideShape(combined: LucideIcon_GolfBall.combinedPath, open: LucideIcon_GolfBall.openPath, closed: LucideIcon_GolfBall.closedPath)
 
     /// Gpu icon
     public static let gpu: LucideShape = LucideShape(combined: LucideIcon_Gpu.combinedPath, open: LucideIcon_Gpu.openPath, closed: LucideIcon_Gpu.closedPath)
@@ -20691,6 +20789,9 @@ public struct Lucide {
 
     /// Ice Cream Cone icon
     public static let iceCreamCone: LucideShape = LucideShape(combined: LucideIcon_IceCreamCone.combinedPath, open: LucideIcon_IceCreamCone.openPath, closed: LucideIcon_IceCreamCone.closedPath)
+
+    /// Ice Skate icon
+    public static let iceSkate: LucideShape = LucideShape(combined: LucideIcon_IceSkate.combinedPath, open: LucideIcon_IceSkate.openPath, closed: LucideIcon_IceSkate.closedPath)
 
     /// Id Card icon
     public static let idCard: LucideShape = LucideShape(combined: LucideIcon_IdCard.combinedPath, open: LucideIcon_IdCard.openPath, closed: LucideIcon_IdCard.closedPath)
@@ -22627,6 +22728,9 @@ public struct Lucide {
     /// Shuffle icon
     public static let shuffle: LucideShape = LucideShape(combined: LucideIcon_Shuffle.combinedPath, open: LucideIcon_Shuffle.openPath, closed: LucideIcon_Shuffle.closedPath)
 
+    /// Shuttlecock icon
+    public static let shuttlecock: LucideShape = LucideShape(combined: LucideIcon_Shuttlecock.combinedPath, open: LucideIcon_Shuttlecock.openPath, closed: LucideIcon_Shuttlecock.closedPath)
+
     /// Sigma icon
     public static let sigma: LucideShape = LucideShape(combined: LucideIcon_Sigma.combinedPath, open: LucideIcon_Sigma.openPath, closed: LucideIcon_Sigma.closedPath)
 
@@ -23371,6 +23475,9 @@ public struct Lucide {
     /// Table Rows Split icon
     public static let tableRowsSplit: LucideShape = LucideShape(combined: LucideIcon_TableRowsSplit.combinedPath, open: LucideIcon_TableRowsSplit.openPath, closed: LucideIcon_TableRowsSplit.closedPath)
 
+    /// Table Tennis icon
+    public static let tableTennis: LucideShape = LucideShape(combined: LucideIcon_TableTennis.combinedPath, open: LucideIcon_TableTennis.openPath, closed: LucideIcon_TableTennis.closedPath)
+
     /// Tablet icon
     public static let tablet: LucideShape = LucideShape(combined: LucideIcon_Tablet.combinedPath, open: LucideIcon_Tablet.openPath, closed: LucideIcon_Tablet.closedPath)
 
@@ -23415,6 +23522,9 @@ public struct Lucide {
 
     /// Telescope icon
     public static let telescope: LucideShape = LucideShape(combined: LucideIcon_Telescope.combinedPath, open: LucideIcon_Telescope.openPath, closed: LucideIcon_Telescope.closedPath)
+
+    /// Tennis Ball icon
+    public static let tennisBall: LucideShape = LucideShape(combined: LucideIcon_TennisBall.combinedPath, open: LucideIcon_TennisBall.openPath, closed: LucideIcon_TennisBall.closedPath)
 
     /// Tent icon
     public static let tent: LucideShape = LucideShape(combined: LucideIcon_Tent.combinedPath, open: LucideIcon_Tent.openPath, closed: LucideIcon_Tent.closedPath)
@@ -25232,10 +25342,10 @@ public struct LucideLab {
 /// Version information for LucideSwift
 public struct LucideVersions {
     /// The version of the LucideSwift library (from git tags)
-    public static let libraryVersion = "0.9.40"
+    public static let libraryVersion = "0.9.41"
     
     /// The version of upstream Lucide Icons bundled with this release
-    public static let lucideVersion = "1.83.0"
+    public static let lucideVersion = "1.84.0"
     
     /// The version of upstream Lucide Lab icons bundled with this release
     public static let lucideLabVersion = "34b6526d0a67bbe67b8a54b9b101018b1377ef28"
