@@ -14,12 +14,12 @@ internal enum LucideIcon_AppWindow {
 /// App Window icon path (combined)
 static let combinedPath: Path = {
     var path = Path()
-    path.move(to: CGPoint(x: 10.0, y: 4.0))
-path.addLine(to: CGPoint(x: 10.0, y: 8.0))
+    path.move(to: CGPoint(x: 14.0, y: 4.0))
+path.addLine(to: CGPoint(x: 14.0, y: 8.0))
+path.move(to: CGPoint(x: 18.0, y: 4.0))
+path.addLine(to: CGPoint(x: 18.0, y: 8.0))
 path.move(to: CGPoint(x: 2.0, y: 8.0))
 path.addLine(to: CGPoint(x: 22.0, y: 8.0))
-path.move(to: CGPoint(x: 6.0, y: 4.0))
-path.addLine(to: CGPoint(x: 6.0, y: 8.0))
 path.move(to: CGPoint(x: 4.0, y: 4.0))
 path.addLine(to: CGPoint(x: 20.0, y: 4.0))
 path.addCurve(to: CGPoint(x: 22.0, y: 6.0), control1: CGPoint(x: 21.104569499661586, y: 4.0), control2: CGPoint(x: 22.0, y: 4.8954305003384135))
@@ -35,12 +35,12 @@ path.closeSubpath()
 /// App Window icon open subpaths
 static let openPath: Path = {
     var path = Path()
-    path.move(to: CGPoint(x: 10.0, y: 4.0))
-path.addLine(to: CGPoint(x: 10.0, y: 8.0))
+    path.move(to: CGPoint(x: 14.0, y: 4.0))
+path.addLine(to: CGPoint(x: 14.0, y: 8.0))
+path.move(to: CGPoint(x: 18.0, y: 4.0))
+path.addLine(to: CGPoint(x: 18.0, y: 8.0))
 path.move(to: CGPoint(x: 2.0, y: 8.0))
 path.addLine(to: CGPoint(x: 22.0, y: 8.0))
-path.move(to: CGPoint(x: 6.0, y: 4.0))
-path.addLine(to: CGPoint(x: 6.0, y: 8.0))
     return path
 }()
 /// App Window icon closed subpaths

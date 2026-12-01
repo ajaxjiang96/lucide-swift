@@ -1,17 +1,17 @@
 //
-//  Icon_link-2.swift
+//  Icon_link-horizontal.swift
 //  LucideSwift
 //
 //  Auto-generated — DO NOT EDIT
-//  Icon: link-2
+//  Icon: link-horizontal
 //
 
 import SwiftUI
 
-/// Link 2 icon
-internal enum LucideIcon_Link2 {
+/// Link Horizontal icon
+internal enum LucideIcon_LinkHorizontal {
     
-/// Link 2 icon path (combined)
+/// Link Horizontal icon path (combined)
 static let combinedPath: Path = {
     var path = Path()
     path.move(to: CGPoint(x: 9.0, y: 17.0))
@@ -28,7 +28,7 @@ path.move(to: CGPoint(x: 8.0, y: 12.0))
 path.addLine(to: CGPoint(x: 16.0, y: 12.0))
     return path
 }()
-/// Link 2 icon open subpaths
+/// Link Horizontal icon open subpaths
 static let openPath: Path = {
     var path = Path()
     path.move(to: CGPoint(x: 9.0, y: 17.0))
@@ -45,7 +45,7 @@ path.move(to: CGPoint(x: 8.0, y: 12.0))
 path.addLine(to: CGPoint(x: 16.0, y: 12.0))
     return path
 }()
-/// Link 2 icon closed subpaths
+/// Link Horizontal icon closed subpaths
 static let closedPath: Path = {
     var path = Path()
             return path

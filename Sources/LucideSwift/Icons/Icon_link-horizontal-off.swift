@@ -1,17 +1,17 @@
 //
-//  Icon_link-2-off.swift
+//  Icon_link-horizontal-off.swift
 //  LucideSwift
 //
 //  Auto-generated — DO NOT EDIT
-//  Icon: link-2-off
+//  Icon: link-horizontal-off
 //
 
 import SwiftUI
 
-/// Link 2 Off icon
-internal enum LucideIcon_Link2Off {
+/// Link Horizontal Off icon
+internal enum LucideIcon_LinkHorizontalOff {
     
-/// Link 2 Off icon path (combined)
+/// Link Horizontal Off icon path (combined)
 static let combinedPath: Path = {
     var path = Path()
     path.move(to: CGPoint(x: 9.0, y: 17.0))
@@ -28,7 +28,7 @@ path.move(to: CGPoint(x: 2.0, y: 2.0))
 path.addLine(to: CGPoint(x: 22.0, y: 22.0))
     return path
 }()
-/// Link 2 Off icon open subpaths
+/// Link Horizontal Off icon open subpaths
 static let openPath: Path = {
     var path = Path()
     path.move(to: CGPoint(x: 9.0, y: 17.0))
@@ -45,7 +45,7 @@ path.move(to: CGPoint(x: 2.0, y: 2.0))
 path.addLine(to: CGPoint(x: 22.0, y: 22.0))
     return path
 }()
-/// Link 2 Off icon closed subpaths
+/// Link Horizontal Off icon closed subpaths
 static let closedPath: Path = {
     var path = Path()
             return path
