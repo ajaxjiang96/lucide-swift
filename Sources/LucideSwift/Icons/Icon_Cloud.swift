@@ -22,7 +22,6 @@ path.addCurve(to: CGPoint(x: 15.71, y: 9.999999999999996), control1: CGPoint(x: 
 path.addLine(to: CGPoint(x: 17.5, y: 10.0))
 path.addCurve(to: CGPoint(x: 22.0, y: 14.5), control1: CGPoint(x: 19.98528137423857, y: 10.0), control2: CGPoint(x: 22.0, y: 12.014718625761429))
 path.addCurve(to: CGPoint(x: 17.5, y: 19.0), control1: CGPoint(x: 22.0, y: 16.98528137423857), control2: CGPoint(x: 19.98528137423857, y: 19.0))
-path.closeSubpath()
     return path
 }()
 /// Cloud icon open subpaths
@@ -41,7 +40,6 @@ path.addCurve(to: CGPoint(x: 15.71, y: 9.999999999999996), control1: CGPoint(x: 
 path.addLine(to: CGPoint(x: 17.5, y: 10.0))
 path.addCurve(to: CGPoint(x: 22.0, y: 14.5), control1: CGPoint(x: 19.98528137423857, y: 10.0), control2: CGPoint(x: 22.0, y: 12.014718625761429))
 path.addCurve(to: CGPoint(x: 17.5, y: 19.0), control1: CGPoint(x: 22.0, y: 16.98528137423857), control2: CGPoint(x: 19.98528137423857, y: 19.0))
-path.closeSubpath()
     return path
 }()
 

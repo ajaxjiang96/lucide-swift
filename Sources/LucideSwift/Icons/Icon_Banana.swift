@@ -25,7 +25,6 @@ path.addCurve(to: CGPoint(x: 18.0, y: 10.0), control1: CGPoint(x: 16.22, y: 2.0)
 path.addCurve(to: CGPoint(x: 7.51, y: 22.0), control1: CGPoint(x: 18.0, y: 16.5), control2: CGPoint(x: 13.8, y: 22.0))
 path.addCurve(to: CGPoint(x: 2.0, y: 20.0), control1: CGPoint(x: 5.11, y: 22.0), control2: CGPoint(x: 2.0, y: 22.0))
 path.addCurve(to: CGPoint(x: 5.15, y: 17.89), control1: CGPoint(x: 2.0, y: 18.5), control2: CGPoint(x: 3.1399999999999997, y: 18.45))
-path.closeSubpath()
     return path
 }()
 /// Banana icon open subpaths
@@ -47,7 +46,6 @@ path.addCurve(to: CGPoint(x: 18.0, y: 10.0), control1: CGPoint(x: 16.22, y: 2.0)
 path.addCurve(to: CGPoint(x: 7.51, y: 22.0), control1: CGPoint(x: 18.0, y: 16.5), control2: CGPoint(x: 13.8, y: 22.0))
 path.addCurve(to: CGPoint(x: 2.0, y: 20.0), control1: CGPoint(x: 5.11, y: 22.0), control2: CGPoint(x: 2.0, y: 22.0))
 path.addCurve(to: CGPoint(x: 5.15, y: 17.89), control1: CGPoint(x: 2.0, y: 18.5), control2: CGPoint(x: 3.1399999999999997, y: 18.45))
-path.closeSubpath()
     return path
 }()
 

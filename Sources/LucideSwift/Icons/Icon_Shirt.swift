@@ -32,7 +32,6 @@ path.addLine(to: CGPoint(x: 20.15, y: 10.0))
 path.addCurve(to: CGPoint(x: 21.139999999999993, y: 9.16), control1: CGPoint(x: 20.641616245406286, y: 10.001416997474077), control2: CGPoint(x: 21.06134311611488, y: 9.645285107175875))
 path.addLine(to: CGPoint(x: 21.719999999999995, y: 5.6899999999999995))
 path.addCurve(to: CGPoint(x: 20.379999999999995, y: 3.46), control1: CGPoint(x: 21.88389006927624, y: 4.718020183579018), control2: CGPoint(x: 21.31516555986847, y: 3.7715607388183274))
-path.closeSubpath()
     return path
 }()
 /// Shirt icon open subpaths
@@ -61,7 +60,6 @@ path.addLine(to: CGPoint(x: 20.15, y: 10.0))
 path.addCurve(to: CGPoint(x: 21.139999999999993, y: 9.16), control1: CGPoint(x: 20.641616245406286, y: 10.001416997474077), control2: CGPoint(x: 21.06134311611488, y: 9.645285107175875))
 path.addLine(to: CGPoint(x: 21.719999999999995, y: 5.6899999999999995))
 path.addCurve(to: CGPoint(x: 20.379999999999995, y: 3.46), control1: CGPoint(x: 21.88389006927624, y: 4.718020183579018), control2: CGPoint(x: 21.31516555986847, y: 3.7715607388183274))
-path.closeSubpath()
     return path
 }()
 

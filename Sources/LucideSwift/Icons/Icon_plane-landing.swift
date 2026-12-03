@@ -36,7 +36,6 @@ path.addLine(to: CGPoint(x: 18.720000000000006, y: 17.91))
 path.addCurve(to: CGPoint(x: 17.350000000000005, y: 17.67), control1: CGPoint(x: 18.250000000000007, y: 17.97), control2: CGPoint(x: 17.770000000000007, y: 17.89))
 path.addLine(to: CGPoint(x: 4.29, y: 11.15))
 path.addCurve(to: CGPoint(x: 3.7699999999999996, y: 10.77), control1: CGPoint(x: 4.097276052963937, y: 11.05225719619376), control2: CGPoint(x: 3.921666281077072, y: 10.923926978276436))
-path.closeSubpath()
     return path
 }()
 /// Plane Landing icon open subpaths
@@ -69,7 +68,6 @@ path.addLine(to: CGPoint(x: 18.720000000000006, y: 17.91))
 path.addCurve(to: CGPoint(x: 17.350000000000005, y: 17.67), control1: CGPoint(x: 18.250000000000007, y: 17.97), control2: CGPoint(x: 17.770000000000007, y: 17.89))
 path.addLine(to: CGPoint(x: 4.29, y: 11.15))
 path.addCurve(to: CGPoint(x: 3.7699999999999996, y: 10.77), control1: CGPoint(x: 4.097276052963937, y: 11.05225719619376), control2: CGPoint(x: 3.921666281077072, y: 10.923926978276436))
-path.closeSubpath()
     return path
 }()
 

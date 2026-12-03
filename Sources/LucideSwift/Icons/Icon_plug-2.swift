@@ -28,7 +28,6 @@ path.addLine(to: CGPoint(x: 18.0, y: 8.0))
 path.addLine(to: CGPoint(x: 18.0, y: 11.0))
 path.addCurve(to: CGPoint(x: 12.0, y: 17.0), control1: CGPoint(x: 18.0, y: 14.313708498984761), control2: CGPoint(x: 15.313708498984761, y: 17.0))
 path.addCurve(to: CGPoint(x: 6.0, y: 11.0), control1: CGPoint(x: 8.68629150101524, y: 17.0), control2: CGPoint(x: 6.000000000000001, y: 14.313708498984761))
-path.closeSubpath()
     return path
 }()
 /// Plug 2 icon open subpaths
@@ -53,7 +52,6 @@ path.addLine(to: CGPoint(x: 18.0, y: 8.0))
 path.addLine(to: CGPoint(x: 18.0, y: 11.0))
 path.addCurve(to: CGPoint(x: 12.0, y: 17.0), control1: CGPoint(x: 18.0, y: 14.313708498984761), control2: CGPoint(x: 15.313708498984761, y: 17.0))
 path.addCurve(to: CGPoint(x: 6.0, y: 11.0), control1: CGPoint(x: 8.68629150101524, y: 17.0), control2: CGPoint(x: 6.000000000000001, y: 14.313708498984761))
-path.closeSubpath()
     return path
 }()
 

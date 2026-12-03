@@ -23,7 +23,6 @@ path.addCurve(to: CGPoint(x: 10.000000000000002, y: 14.539999999999997), control
 path.addLine(to: CGPoint(x: 10.0, y: 4.0))
 path.addCurve(to: CGPoint(x: 12.0, y: 2.0), control1: CGPoint(x: 10.0, y: 2.8954305003384126), control2: CGPoint(x: 10.895430500338414, y: 2.0))
 path.addCurve(to: CGPoint(x: 14.0, y: 4.0), control1: CGPoint(x: 13.104569499661586, y: 2.0), control2: CGPoint(x: 14.0, y: 2.895430500338413))
-path.closeSubpath()
     return path
 }()
 /// Thermometer icon open subpaths
@@ -43,7 +42,6 @@ path.addCurve(to: CGPoint(x: 10.000000000000002, y: 14.539999999999997), control
 path.addLine(to: CGPoint(x: 10.0, y: 4.0))
 path.addCurve(to: CGPoint(x: 12.0, y: 2.0), control1: CGPoint(x: 10.0, y: 2.8954305003384126), control2: CGPoint(x: 10.895430500338414, y: 2.0))
 path.addCurve(to: CGPoint(x: 14.0, y: 4.0), control1: CGPoint(x: 13.104569499661586, y: 2.0), control2: CGPoint(x: 14.0, y: 2.895430500338413))
-path.closeSubpath()
     return path
 }()
 

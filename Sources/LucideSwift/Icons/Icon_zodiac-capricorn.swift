@@ -22,7 +22,6 @@ path.addCurve(to: CGPoint(x: 7.0, y: 6.5), control1: CGPoint(x: 8.56700337559222
 path.move(to: CGPoint(x: 7.0, y: 19.0))
 path.addLine(to: CGPoint(x: 7.0, y: 6.0))
 path.addCurve(to: CGPoint(x: 4.0, y: 3.0), control1: CGPoint(x: 7.0, y: 4.343145750507619), control2: CGPoint(x: 5.656854249492381, y: 3.0))
-path.addLine(to: CGPoint(x: 4.0, y: 3.0))
 path.move(to: CGPoint(x: 14.0, y: 17.0))
 path.addCurve(to: CGPoint(x: 17.0, y: 20.0), control1: CGPoint(x: 14.0, y: 18.65685424949238), control2: CGPoint(x: 15.343145750507619, y: 20.0))
 path.addCurve(to: CGPoint(x: 20.0, y: 17.0), control1: CGPoint(x: 18.65685424949238, y: 20.0), control2: CGPoint(x: 20.0, y: 18.65685424949238))
@@ -41,7 +40,6 @@ path.addCurve(to: CGPoint(x: 7.0, y: 6.5), control1: CGPoint(x: 8.56700337559222
 path.move(to: CGPoint(x: 7.0, y: 19.0))
 path.addLine(to: CGPoint(x: 7.0, y: 6.0))
 path.addCurve(to: CGPoint(x: 4.0, y: 3.0), control1: CGPoint(x: 7.0, y: 4.343145750507619), control2: CGPoint(x: 5.656854249492381, y: 3.0))
-path.addLine(to: CGPoint(x: 4.0, y: 3.0))
     return path
 }()
 /// Zodiac Capricorn icon closed subpaths

@@ -19,7 +19,7 @@ path.addCurve(to: CGPoint(x: 11.398999999999997, y: 21.799), control1: CGPoint(x
 path.addCurve(to: CGPoint(x: 4.0, y: 10.0), control1: CGPoint(x: 9.539, y: 20.193), control2: CGPoint(x: 4.0, y: 14.993))
 path.addCurve(to: CGPoint(x: 12.0, y: 2.0), control1: CGPoint(x: 4.000000000000001, y: 5.5817220013536515), control2: CGPoint(x: 7.581722001353653, y: 2.0))
 path.addCurve(to: CGPoint(x: 20.0, y: 10.0), control1: CGPoint(x: 16.41827799864635, y: 2.0), control2: CGPoint(x: 20.0, y: 5.581722001353652))
-path.addCurve(to: CGPoint(x: 19.888, y: 11.262), control1: CGPoint(x: 20.0, y: 10.42), control2: CGPoint(x: 19.961, y: 10.841))
+path.addQuadCurve(to: CGPoint(x: 19.888, y: 11.262), control: CGPoint(x: 19.999, y: 10.63))
 path.move(to: CGPoint(x: 22.0, y: 22.0))
 path.addLine(to: CGPoint(x: 20.12, y: 20.12))
 path.move(to: CGPoint(x: 9.0, y: 10.0))
@@ -42,7 +42,7 @@ path.addCurve(to: CGPoint(x: 11.398999999999997, y: 21.799), control1: CGPoint(x
 path.addCurve(to: CGPoint(x: 4.0, y: 10.0), control1: CGPoint(x: 9.539, y: 20.193), control2: CGPoint(x: 4.0, y: 14.993))
 path.addCurve(to: CGPoint(x: 12.0, y: 2.0), control1: CGPoint(x: 4.000000000000001, y: 5.5817220013536515), control2: CGPoint(x: 7.581722001353653, y: 2.0))
 path.addCurve(to: CGPoint(x: 20.0, y: 10.0), control1: CGPoint(x: 16.41827799864635, y: 2.0), control2: CGPoint(x: 20.0, y: 5.581722001353652))
-path.addCurve(to: CGPoint(x: 19.888, y: 11.262), control1: CGPoint(x: 20.0, y: 10.42), control2: CGPoint(x: 19.961, y: 10.841))
+path.addQuadCurve(to: CGPoint(x: 19.888, y: 11.262), control: CGPoint(x: 19.999, y: 10.63))
 path.move(to: CGPoint(x: 22.0, y: 22.0))
 path.addLine(to: CGPoint(x: 20.12, y: 20.12))
     return path

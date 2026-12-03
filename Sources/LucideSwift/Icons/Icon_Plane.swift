@@ -37,7 +37,6 @@ path.addLine(to: CGPoint(x: 15.5, y: 20.3))
 path.addCurve(to: CGPoint(x: 16.8, y: 20.6), control1: CGPoint(x: 15.8, y: 20.7), control2: CGPoint(x: 16.3, y: 20.8))
 path.addLine(to: CGPoint(x: 17.3, y: 20.400000000000002))
 path.addCurve(to: CGPoint(x: 17.8, y: 19.200000000000003), control1: CGPoint(x: 17.7, y: 20.1), control2: CGPoint(x: 17.900000000000002, y: 19.700000000000003))
-path.closeSubpath()
     return path
 }()
 /// Plane icon open subpaths
@@ -71,7 +70,6 @@ path.addLine(to: CGPoint(x: 15.5, y: 20.3))
 path.addCurve(to: CGPoint(x: 16.8, y: 20.6), control1: CGPoint(x: 15.8, y: 20.7), control2: CGPoint(x: 16.3, y: 20.8))
 path.addLine(to: CGPoint(x: 17.3, y: 20.400000000000002))
 path.addCurve(to: CGPoint(x: 17.8, y: 19.200000000000003), control1: CGPoint(x: 17.7, y: 20.1), control2: CGPoint(x: 17.900000000000002, y: 19.700000000000003))
-path.closeSubpath()
     return path
 }()
 
