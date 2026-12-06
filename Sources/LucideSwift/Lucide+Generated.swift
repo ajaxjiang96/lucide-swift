@@ -3,8 +3,8 @@
 //  LucideSwift
 //
 //  Auto-generated from Lucide Icons using SVGPath
-//  Library Version: 0.9.43
-//  Lucide Icons Version: 1.87.0
+//  Library Version: 0.9.44
+//  Lucide Icons Version: 1.88.0
 //  Lucide Lab Version: 34b6526d0a67bbe67b8a54b9b101018b1377ef28
 //  DO NOT EDIT MANUALLY
 //
@@ -336,11 +336,14 @@ public enum LucideIconName: String, CaseIterable {
     case calendarPlus
     case calendarPlus2
     case calendarRange
+    case calendarRss
     case calendarSearch
     case calendarSync
     case calendarX
     case calendarX2
     case calendars
+    case camcorder
+    case camcorderOff
     case camera
     case cameraOff
     case can
@@ -1040,6 +1043,7 @@ public enum LucideIconName: String, CaseIterable {
     case idCardLanyard
     case image
     case imageDown
+    case imageExclamationPoint
     case imageMinus
     case imageOff
     case imagePlay
@@ -2840,6 +2844,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CalendarPlus2.combinedPath
         case .calendarRange:
             return LucideIcon_CalendarRange.combinedPath
+        case .calendarRss:
+            return LucideIcon_CalendarRss.combinedPath
         case .calendarSearch:
             return LucideIcon_CalendarSearch.combinedPath
         case .calendarSync:
@@ -2850,6 +2856,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CalendarX2.combinedPath
         case .calendars:
             return LucideIcon_Calendars.combinedPath
+        case .camcorder:
+            return LucideIcon_Camcorder.combinedPath
+        case .camcorderOff:
+            return LucideIcon_CamcorderOff.combinedPath
         case .camera:
             return LucideIcon_Camera.combinedPath
         case .cameraOff:
@@ -4248,6 +4258,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Image.combinedPath
         case .imageDown:
             return LucideIcon_ImageDown.combinedPath
+        case .imageExclamationPoint:
+            return LucideIcon_ImageExclamationPoint.combinedPath
         case .imageMinus:
             return LucideIcon_ImageMinus.combinedPath
         case .imageOff:
@@ -7202,6 +7214,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CalendarPlus2.openPath
         case .calendarRange:
             return LucideIcon_CalendarRange.openPath
+        case .calendarRss:
+            return LucideIcon_CalendarRss.openPath
         case .calendarSearch:
             return LucideIcon_CalendarSearch.openPath
         case .calendarSync:
@@ -7212,6 +7226,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CalendarX2.openPath
         case .calendars:
             return LucideIcon_Calendars.openPath
+        case .camcorder:
+            return LucideIcon_Camcorder.openPath
+        case .camcorderOff:
+            return LucideIcon_CamcorderOff.openPath
         case .camera:
             return LucideIcon_Camera.openPath
         case .cameraOff:
@@ -8610,6 +8628,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Image.openPath
         case .imageDown:
             return LucideIcon_ImageDown.openPath
+        case .imageExclamationPoint:
+            return LucideIcon_ImageExclamationPoint.openPath
         case .imageMinus:
             return LucideIcon_ImageMinus.openPath
         case .imageOff:
@@ -11564,6 +11584,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CalendarPlus2.closedPath
         case .calendarRange:
             return LucideIcon_CalendarRange.closedPath
+        case .calendarRss:
+            return LucideIcon_CalendarRss.closedPath
         case .calendarSearch:
             return LucideIcon_CalendarSearch.closedPath
         case .calendarSync:
@@ -11574,6 +11596,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CalendarX2.closedPath
         case .calendars:
             return LucideIcon_Calendars.closedPath
+        case .camcorder:
+            return LucideIcon_Camcorder.closedPath
+        case .camcorderOff:
+            return LucideIcon_CamcorderOff.closedPath
         case .camera:
             return LucideIcon_Camera.closedPath
         case .cameraOff:
@@ -12972,6 +12998,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Image.closedPath
         case .imageDown:
             return LucideIcon_ImageDown.closedPath
+        case .imageExclamationPoint:
+            return LucideIcon_ImageExclamationPoint.closedPath
         case .imageMinus:
             return LucideIcon_ImageMinus.closedPath
         case .imageOff:
@@ -18902,6 +18930,9 @@ public struct Lucide {
     /// Calendar Range icon
     public static let calendarRange: LucideShape = LucideShape(combined: LucideIcon_CalendarRange.combinedPath, open: LucideIcon_CalendarRange.openPath, closed: LucideIcon_CalendarRange.closedPath)
 
+    /// Calendar Rss icon
+    public static let calendarRss: LucideShape = LucideShape(combined: LucideIcon_CalendarRss.combinedPath, open: LucideIcon_CalendarRss.openPath, closed: LucideIcon_CalendarRss.closedPath)
+
     /// Calendar Search icon
     public static let calendarSearch: LucideShape = LucideShape(combined: LucideIcon_CalendarSearch.combinedPath, open: LucideIcon_CalendarSearch.openPath, closed: LucideIcon_CalendarSearch.closedPath)
 
@@ -18916,6 +18947,12 @@ public struct Lucide {
 
     /// Calendars icon
     public static let calendars: LucideShape = LucideShape(combined: LucideIcon_Calendars.combinedPath, open: LucideIcon_Calendars.openPath, closed: LucideIcon_Calendars.closedPath)
+
+    /// Camcorder icon
+    public static let camcorder: LucideShape = LucideShape(combined: LucideIcon_Camcorder.combinedPath, open: LucideIcon_Camcorder.openPath, closed: LucideIcon_Camcorder.closedPath)
+
+    /// Camcorder Off icon
+    public static let camcorderOff: LucideShape = LucideShape(combined: LucideIcon_CamcorderOff.combinedPath, open: LucideIcon_CamcorderOff.openPath, closed: LucideIcon_CamcorderOff.closedPath)
 
     /// Camera icon
     public static let camera: LucideShape = LucideShape(combined: LucideIcon_Camera.combinedPath, open: LucideIcon_Camera.openPath, closed: LucideIcon_Camera.closedPath)
@@ -21013,6 +21050,9 @@ public struct Lucide {
 
     /// Image Down icon
     public static let imageDown: LucideShape = LucideShape(combined: LucideIcon_ImageDown.combinedPath, open: LucideIcon_ImageDown.openPath, closed: LucideIcon_ImageDown.closedPath)
+
+    /// Image Exclamation Point icon
+    public static let imageExclamationPoint: LucideShape = LucideShape(combined: LucideIcon_ImageExclamationPoint.combinedPath, open: LucideIcon_ImageExclamationPoint.openPath, closed: LucideIcon_ImageExclamationPoint.closedPath)
 
     /// Image Minus icon
     public static let imageMinus: LucideShape = LucideShape(combined: LucideIcon_ImageMinus.combinedPath, open: LucideIcon_ImageMinus.openPath, closed: LucideIcon_ImageMinus.closedPath)
@@ -25602,10 +25642,10 @@ public struct LucideLab {
 /// Version information for LucideSwift
 public struct LucideVersions {
     /// The version of the LucideSwift library (from git tags)
-    public static let libraryVersion = "0.9.43"
+    public static let libraryVersion = "0.9.44"
     
     /// The version of upstream Lucide Icons bundled with this release
-    public static let lucideVersion = "1.87.0"
+    public static let lucideVersion = "1.88.0"
     
     /// The version of upstream Lucide Lab icons bundled with this release
     public static let lucideLabVersion = "34b6526d0a67bbe67b8a54b9b101018b1377ef28"
