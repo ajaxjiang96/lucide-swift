@@ -3,8 +3,8 @@
 //  LucideSwift
 //
 //  Auto-generated from Lucide Icons using SVGPath
-//  Library Version: 0.9.46
-//  Lucide Icons Version: 1.90.0
+//  Library Version: 0.9.47
+//  Lucide Icons Version: 1.91.0
 //  Lucide Lab Version: 34b6526d0a67bbe67b8a54b9b101018b1377ef28
 //  DO NOT EDIT MANUALLY
 //
@@ -210,6 +210,7 @@ public enum LucideIconName: String, CaseIterable {
     case betweenVerticalEnd
     case betweenVerticalStart
     case bicepsFlexed
+    case bigWave
     case binary
     case binoculars
     case biohazard
@@ -1030,6 +1031,7 @@ public enum LucideIconName: String, CaseIterable {
     case houseArrowLeft
     case houseArrowRight
     case houseCog
+    case houseCrackGround
     case houseHeart
     case housePlug
     case housePlus
@@ -2126,6 +2128,7 @@ public enum LucideIconName: String, CaseIterable {
     case virus
     case virusOff
     case voicemail
+    case volcano
     case volleyball
     case volume
     case volume1
@@ -2592,6 +2595,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BetweenVerticalStart.combinedPath
         case .bicepsFlexed:
             return LucideIcon_BicepsFlexed.combinedPath
+        case .bigWave:
+            return LucideIcon_BigWave.combinedPath
         case .binary:
             return LucideIcon_Binary.combinedPath
         case .binoculars:
@@ -4232,6 +4237,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_HouseArrowRight.combinedPath
         case .houseCog:
             return LucideIcon_HouseCog.combinedPath
+        case .houseCrackGround:
+            return LucideIcon_HouseCrackGround.combinedPath
         case .houseHeart:
             return LucideIcon_HouseHeart.combinedPath
         case .housePlug:
@@ -6424,6 +6431,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_VirusOff.combinedPath
         case .voicemail:
             return LucideIcon_Voicemail.combinedPath
+        case .volcano:
+            return LucideIcon_Volcano.combinedPath
         case .volleyball:
             return LucideIcon_Volleyball.combinedPath
         case .volume:
@@ -6962,6 +6971,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BetweenVerticalStart.openPath
         case .bicepsFlexed:
             return LucideIcon_BicepsFlexed.openPath
+        case .bigWave:
+            return LucideIcon_BigWave.openPath
         case .binary:
             return LucideIcon_Binary.openPath
         case .binoculars:
@@ -8602,6 +8613,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_HouseArrowRight.openPath
         case .houseCog:
             return LucideIcon_HouseCog.openPath
+        case .houseCrackGround:
+            return LucideIcon_HouseCrackGround.openPath
         case .houseHeart:
             return LucideIcon_HouseHeart.openPath
         case .housePlug:
@@ -10794,6 +10807,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_VirusOff.openPath
         case .voicemail:
             return LucideIcon_Voicemail.openPath
+        case .volcano:
+            return LucideIcon_Volcano.openPath
         case .volleyball:
             return LucideIcon_Volleyball.openPath
         case .volume:
@@ -11332,6 +11347,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BetweenVerticalStart.closedPath
         case .bicepsFlexed:
             return LucideIcon_BicepsFlexed.closedPath
+        case .bigWave:
+            return LucideIcon_BigWave.closedPath
         case .binary:
             return LucideIcon_Binary.closedPath
         case .binoculars:
@@ -12972,6 +12989,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_HouseArrowRight.closedPath
         case .houseCog:
             return LucideIcon_HouseCog.closedPath
+        case .houseCrackGround:
+            return LucideIcon_HouseCrackGround.closedPath
         case .houseHeart:
             return LucideIcon_HouseHeart.closedPath
         case .housePlug:
@@ -15164,6 +15183,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_VirusOff.closedPath
         case .voicemail:
             return LucideIcon_Voicemail.closedPath
+        case .volcano:
+            return LucideIcon_Volcano.closedPath
         case .volleyball:
             return LucideIcon_Volleyball.closedPath
         case .volume:
@@ -18552,6 +18573,9 @@ public struct Lucide {
     /// Biceps Flexed icon
     public static let bicepsFlexed: LucideShape = LucideShape(combined: LucideIcon_BicepsFlexed.combinedPath, open: LucideIcon_BicepsFlexed.openPath, closed: LucideIcon_BicepsFlexed.closedPath)
 
+    /// Big Wave icon
+    public static let bigWave: LucideShape = LucideShape(combined: LucideIcon_BigWave.combinedPath, open: LucideIcon_BigWave.openPath, closed: LucideIcon_BigWave.closedPath)
+
     /// Binary icon
     public static let binary: LucideShape = LucideShape(combined: LucideIcon_Binary.combinedPath, open: LucideIcon_Binary.openPath, closed: LucideIcon_Binary.closedPath)
 
@@ -21011,6 +21035,9 @@ public struct Lucide {
 
     /// House Cog icon
     public static let houseCog: LucideShape = LucideShape(combined: LucideIcon_HouseCog.combinedPath, open: LucideIcon_HouseCog.openPath, closed: LucideIcon_HouseCog.closedPath)
+
+    /// House Crack Ground icon
+    public static let houseCrackGround: LucideShape = LucideShape(combined: LucideIcon_HouseCrackGround.combinedPath, open: LucideIcon_HouseCrackGround.openPath, closed: LucideIcon_HouseCrackGround.closedPath)
 
     /// House Heart icon
     public static let houseHeart: LucideShape = LucideShape(combined: LucideIcon_HouseHeart.combinedPath, open: LucideIcon_HouseHeart.openPath, closed: LucideIcon_HouseHeart.closedPath)
@@ -24300,6 +24327,9 @@ public struct Lucide {
     /// Voicemail icon
     public static let voicemail: LucideShape = LucideShape(combined: LucideIcon_Voicemail.combinedPath, open: LucideIcon_Voicemail.openPath, closed: LucideIcon_Voicemail.closedPath)
 
+    /// Volcano icon
+    public static let volcano: LucideShape = LucideShape(combined: LucideIcon_Volcano.combinedPath, open: LucideIcon_Volcano.openPath, closed: LucideIcon_Volcano.closedPath)
+
     /// Volleyball icon
     public static let volleyball: LucideShape = LucideShape(combined: LucideIcon_Volleyball.combinedPath, open: LucideIcon_Volleyball.openPath, closed: LucideIcon_Volleyball.closedPath)
 
@@ -25642,10 +25672,10 @@ public struct LucideLab {
 /// Version information for LucideSwift
 public struct LucideVersions {
     /// The version of the LucideSwift library (from git tags)
-    public static let libraryVersion = "0.9.46"
+    public static let libraryVersion = "0.9.47"
     
     /// The version of upstream Lucide Icons bundled with this release
-    public static let lucideVersion = "1.90.0"
+    public static let lucideVersion = "1.91.0"
     
     /// The version of upstream Lucide Lab icons bundled with this release
     public static let lucideLabVersion = "34b6526d0a67bbe67b8a54b9b101018b1377ef28"
