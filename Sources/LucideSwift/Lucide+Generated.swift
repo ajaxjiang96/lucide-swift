@@ -3,8 +3,8 @@
 //  LucideSwift
 //
 //  Auto-generated from Lucide Icons using SVGPath
-//  Library Version: 0.9.47
-//  Lucide Icons Version: 1.91.0
+//  Library Version: 0.9.48
+//  Lucide Icons Version: 1.92.0
 //  Lucide Lab Version: 34b6526d0a67bbe67b8a54b9b101018b1377ef28
 //  DO NOT EDIT MANUALLY
 //
@@ -476,6 +476,7 @@ public enum LucideIconName: String, CaseIterable {
     case circleDashedCheck
     case circleDivide
     case circleDollarSign
+    case circleDollarSignOff
     case circleDot
     case circleDotDashed
     case circleEllipsis
@@ -529,12 +530,14 @@ public enum LucideIconName: String, CaseIterable {
     case circleSlash
     case circleSlash2
     case circleSmall
+    case circleSmallOff
     case circleSpeedLines
     case circleStar
     case circleStop
     case circleUser
     case circleUserRound
     case circleX
+    case circlesSmall
     case circuitBoard
     case citrus
     case clapperboard
@@ -574,6 +577,7 @@ public enum LucideIconName: String, CaseIterable {
     case clockExclamationPoint
     case clockFading
     case clockPlus
+    case clockX
     case closedCaption
     case cloud
     case cloudBackup
@@ -720,6 +724,7 @@ public enum LucideIconName: String, CaseIterable {
     case droplets
     case drum
     case drumstick
+    case duck
     case dumbbell
     case ear
     case earOff
@@ -852,6 +857,7 @@ public enum LucideIconName: String, CaseIterable {
     case folder
     case folderArchive
     case folderBookmark
+    case folderBox
     case folderCheck
     case folderClock
     case folderClosed
@@ -974,6 +980,7 @@ public enum LucideIconName: String, CaseIterable {
     case ham
     case hamburger
     case hammer
+    case hammerBallPeen
     case hand
     case handCoins
     case handFist
@@ -1673,6 +1680,7 @@ public enum LucideIconName: String, CaseIterable {
     case shell
     case shelvingUnit
     case shield
+    case shieldArrowRightEnter
     case shieldBan
     case shieldCheck
     case shieldCog
@@ -1951,6 +1959,7 @@ public enum LucideIconName: String, CaseIterable {
     case tableCellsMerge
     case tableCellsSplit
     case tableColumnsSplit
+    case tableDictionary
     case tableOfContents
     case tableProperties
     case tableRowsSplit
@@ -2050,6 +2059,7 @@ public enum LucideIconName: String, CaseIterable {
     case triangleExclamationPoint
     case triangleRight
     case trophy
+    case trowel
     case truck
     case truckElectric
     case tubeLotion
@@ -2083,6 +2093,7 @@ public enum LucideIconName: String, CaseIterable {
     case userMinus
     case userPen
     case userPlus
+    case userQuestionMark
     case userRound
     case userRoundArrowLeft
     case userRoundCheck
@@ -2094,6 +2105,7 @@ public enum LucideIconName: String, CaseIterable {
     case userRoundMinus
     case userRoundPen
     case userRoundPlus
+    case userRoundQuestionMark
     case userRoundSearch
     case userRoundShield
     case userRoundStar
@@ -2142,6 +2154,7 @@ public enum LucideIconName: String, CaseIterable {
     case wallpaper
     case wand
     case wandSparkles
+    case wardrobe
     case warehouse
     case warehouseWaves
     case washingMachine
@@ -3127,6 +3140,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CircleDivide.combinedPath
         case .circleDollarSign:
             return LucideIcon_CircleDollarSign.combinedPath
+        case .circleDollarSignOff:
+            return LucideIcon_CircleDollarSignOff.combinedPath
         case .circleDot:
             return LucideIcon_CircleDot.combinedPath
         case .circleDotDashed:
@@ -3233,6 +3248,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CircleSlash2.combinedPath
         case .circleSmall:
             return LucideIcon_CircleSmall.combinedPath
+        case .circleSmallOff:
+            return LucideIcon_CircleSmallOff.combinedPath
         case .circleSpeedLines:
             return LucideIcon_CircleSpeedLines.combinedPath
         case .circleStar:
@@ -3245,6 +3262,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CircleUserRound.combinedPath
         case .circleX:
             return LucideIcon_CircleX.combinedPath
+        case .circlesSmall:
+            return LucideIcon_CirclesSmall.combinedPath
         case .circuitBoard:
             return LucideIcon_CircuitBoard.combinedPath
         case .citrus:
@@ -3323,6 +3342,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ClockFading.combinedPath
         case .clockPlus:
             return LucideIcon_ClockPlus.combinedPath
+        case .clockX:
+            return LucideIcon_ClockX.combinedPath
         case .closedCaption:
             return LucideIcon_ClosedCaption.combinedPath
         case .cloud:
@@ -3615,6 +3636,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Drum.combinedPath
         case .drumstick:
             return LucideIcon_Drumstick.combinedPath
+        case .duck:
+            return LucideIcon_Duck.combinedPath
         case .dumbbell:
             return LucideIcon_Dumbbell.combinedPath
         case .ear:
@@ -3879,6 +3902,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_FolderArchive.combinedPath
         case .folderBookmark:
             return LucideIcon_FolderBookmark.combinedPath
+        case .folderBox:
+            return LucideIcon_FolderBox.combinedPath
         case .folderCheck:
             return LucideIcon_FolderCheck.combinedPath
         case .folderClock:
@@ -4123,6 +4148,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Hamburger.combinedPath
         case .hammer:
             return LucideIcon_Hammer.combinedPath
+        case .hammerBallPeen:
+            return LucideIcon_HammerBallPeen.combinedPath
         case .hand:
             return LucideIcon_Hand.combinedPath
         case .handCoins:
@@ -5521,6 +5548,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ShelvingUnit.combinedPath
         case .shield:
             return LucideIcon_Shield.combinedPath
+        case .shieldArrowRightEnter:
+            return LucideIcon_ShieldArrowRightEnter.combinedPath
         case .shieldBan:
             return LucideIcon_ShieldBan.combinedPath
         case .shieldCheck:
@@ -6077,6 +6106,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TableCellsSplit.combinedPath
         case .tableColumnsSplit:
             return LucideIcon_TableColumnsSplit.combinedPath
+        case .tableDictionary:
+            return LucideIcon_TableDictionary.combinedPath
         case .tableOfContents:
             return LucideIcon_TableOfContents.combinedPath
         case .tableProperties:
@@ -6275,6 +6306,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TriangleRight.combinedPath
         case .trophy:
             return LucideIcon_Trophy.combinedPath
+        case .trowel:
+            return LucideIcon_Trowel.combinedPath
         case .truck:
             return LucideIcon_Truck.combinedPath
         case .truckElectric:
@@ -6341,6 +6374,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_UserPen.combinedPath
         case .userPlus:
             return LucideIcon_UserPlus.combinedPath
+        case .userQuestionMark:
+            return LucideIcon_UserQuestionMark.combinedPath
         case .userRound:
             return LucideIcon_UserRound.combinedPath
         case .userRoundArrowLeft:
@@ -6363,6 +6398,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_UserRoundPen.combinedPath
         case .userRoundPlus:
             return LucideIcon_UserRoundPlus.combinedPath
+        case .userRoundQuestionMark:
+            return LucideIcon_UserRoundQuestionMark.combinedPath
         case .userRoundSearch:
             return LucideIcon_UserRoundSearch.combinedPath
         case .userRoundShield:
@@ -6459,6 +6496,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Wand.combinedPath
         case .wandSparkles:
             return LucideIcon_WandSparkles.combinedPath
+        case .wardrobe:
+            return LucideIcon_Wardrobe.combinedPath
         case .warehouse:
             return LucideIcon_Warehouse.combinedPath
         case .warehouseWaves:
@@ -7503,6 +7542,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CircleDivide.openPath
         case .circleDollarSign:
             return LucideIcon_CircleDollarSign.openPath
+        case .circleDollarSignOff:
+            return LucideIcon_CircleDollarSignOff.openPath
         case .circleDot:
             return LucideIcon_CircleDot.openPath
         case .circleDotDashed:
@@ -7609,6 +7650,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CircleSlash2.openPath
         case .circleSmall:
             return LucideIcon_CircleSmall.openPath
+        case .circleSmallOff:
+            return LucideIcon_CircleSmallOff.openPath
         case .circleSpeedLines:
             return LucideIcon_CircleSpeedLines.openPath
         case .circleStar:
@@ -7621,6 +7664,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CircleUserRound.openPath
         case .circleX:
             return LucideIcon_CircleX.openPath
+        case .circlesSmall:
+            return LucideIcon_CirclesSmall.openPath
         case .circuitBoard:
             return LucideIcon_CircuitBoard.openPath
         case .citrus:
@@ -7699,6 +7744,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ClockFading.openPath
         case .clockPlus:
             return LucideIcon_ClockPlus.openPath
+        case .clockX:
+            return LucideIcon_ClockX.openPath
         case .closedCaption:
             return LucideIcon_ClosedCaption.openPath
         case .cloud:
@@ -7991,6 +8038,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Drum.openPath
         case .drumstick:
             return LucideIcon_Drumstick.openPath
+        case .duck:
+            return LucideIcon_Duck.openPath
         case .dumbbell:
             return LucideIcon_Dumbbell.openPath
         case .ear:
@@ -8255,6 +8304,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_FolderArchive.openPath
         case .folderBookmark:
             return LucideIcon_FolderBookmark.openPath
+        case .folderBox:
+            return LucideIcon_FolderBox.openPath
         case .folderCheck:
             return LucideIcon_FolderCheck.openPath
         case .folderClock:
@@ -8499,6 +8550,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Hamburger.openPath
         case .hammer:
             return LucideIcon_Hammer.openPath
+        case .hammerBallPeen:
+            return LucideIcon_HammerBallPeen.openPath
         case .hand:
             return LucideIcon_Hand.openPath
         case .handCoins:
@@ -9897,6 +9950,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ShelvingUnit.openPath
         case .shield:
             return LucideIcon_Shield.openPath
+        case .shieldArrowRightEnter:
+            return LucideIcon_ShieldArrowRightEnter.openPath
         case .shieldBan:
             return LucideIcon_ShieldBan.openPath
         case .shieldCheck:
@@ -10453,6 +10508,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TableCellsSplit.openPath
         case .tableColumnsSplit:
             return LucideIcon_TableColumnsSplit.openPath
+        case .tableDictionary:
+            return LucideIcon_TableDictionary.openPath
         case .tableOfContents:
             return LucideIcon_TableOfContents.openPath
         case .tableProperties:
@@ -10651,6 +10708,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TriangleRight.openPath
         case .trophy:
             return LucideIcon_Trophy.openPath
+        case .trowel:
+            return LucideIcon_Trowel.openPath
         case .truck:
             return LucideIcon_Truck.openPath
         case .truckElectric:
@@ -10717,6 +10776,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_UserPen.openPath
         case .userPlus:
             return LucideIcon_UserPlus.openPath
+        case .userQuestionMark:
+            return LucideIcon_UserQuestionMark.openPath
         case .userRound:
             return LucideIcon_UserRound.openPath
         case .userRoundArrowLeft:
@@ -10739,6 +10800,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_UserRoundPen.openPath
         case .userRoundPlus:
             return LucideIcon_UserRoundPlus.openPath
+        case .userRoundQuestionMark:
+            return LucideIcon_UserRoundQuestionMark.openPath
         case .userRoundSearch:
             return LucideIcon_UserRoundSearch.openPath
         case .userRoundShield:
@@ -10835,6 +10898,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Wand.openPath
         case .wandSparkles:
             return LucideIcon_WandSparkles.openPath
+        case .wardrobe:
+            return LucideIcon_Wardrobe.openPath
         case .warehouse:
             return LucideIcon_Warehouse.openPath
         case .warehouseWaves:
@@ -11879,6 +11944,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CircleDivide.closedPath
         case .circleDollarSign:
             return LucideIcon_CircleDollarSign.closedPath
+        case .circleDollarSignOff:
+            return LucideIcon_CircleDollarSignOff.closedPath
         case .circleDot:
             return LucideIcon_CircleDot.closedPath
         case .circleDotDashed:
@@ -11985,6 +12052,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CircleSlash2.closedPath
         case .circleSmall:
             return LucideIcon_CircleSmall.closedPath
+        case .circleSmallOff:
+            return LucideIcon_CircleSmallOff.closedPath
         case .circleSpeedLines:
             return LucideIcon_CircleSpeedLines.closedPath
         case .circleStar:
@@ -11997,6 +12066,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CircleUserRound.closedPath
         case .circleX:
             return LucideIcon_CircleX.closedPath
+        case .circlesSmall:
+            return LucideIcon_CirclesSmall.closedPath
         case .circuitBoard:
             return LucideIcon_CircuitBoard.closedPath
         case .citrus:
@@ -12075,6 +12146,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ClockFading.closedPath
         case .clockPlus:
             return LucideIcon_ClockPlus.closedPath
+        case .clockX:
+            return LucideIcon_ClockX.closedPath
         case .closedCaption:
             return LucideIcon_ClosedCaption.closedPath
         case .cloud:
@@ -12367,6 +12440,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Drum.closedPath
         case .drumstick:
             return LucideIcon_Drumstick.closedPath
+        case .duck:
+            return LucideIcon_Duck.closedPath
         case .dumbbell:
             return LucideIcon_Dumbbell.closedPath
         case .ear:
@@ -12631,6 +12706,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_FolderArchive.closedPath
         case .folderBookmark:
             return LucideIcon_FolderBookmark.closedPath
+        case .folderBox:
+            return LucideIcon_FolderBox.closedPath
         case .folderCheck:
             return LucideIcon_FolderCheck.closedPath
         case .folderClock:
@@ -12875,6 +12952,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Hamburger.closedPath
         case .hammer:
             return LucideIcon_Hammer.closedPath
+        case .hammerBallPeen:
+            return LucideIcon_HammerBallPeen.closedPath
         case .hand:
             return LucideIcon_Hand.closedPath
         case .handCoins:
@@ -14273,6 +14352,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ShelvingUnit.closedPath
         case .shield:
             return LucideIcon_Shield.closedPath
+        case .shieldArrowRightEnter:
+            return LucideIcon_ShieldArrowRightEnter.closedPath
         case .shieldBan:
             return LucideIcon_ShieldBan.closedPath
         case .shieldCheck:
@@ -14829,6 +14910,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TableCellsSplit.closedPath
         case .tableColumnsSplit:
             return LucideIcon_TableColumnsSplit.closedPath
+        case .tableDictionary:
+            return LucideIcon_TableDictionary.closedPath
         case .tableOfContents:
             return LucideIcon_TableOfContents.closedPath
         case .tableProperties:
@@ -15027,6 +15110,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TriangleRight.closedPath
         case .trophy:
             return LucideIcon_Trophy.closedPath
+        case .trowel:
+            return LucideIcon_Trowel.closedPath
         case .truck:
             return LucideIcon_Truck.closedPath
         case .truckElectric:
@@ -15093,6 +15178,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_UserPen.closedPath
         case .userPlus:
             return LucideIcon_UserPlus.closedPath
+        case .userQuestionMark:
+            return LucideIcon_UserQuestionMark.closedPath
         case .userRound:
             return LucideIcon_UserRound.closedPath
         case .userRoundArrowLeft:
@@ -15115,6 +15202,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_UserRoundPen.closedPath
         case .userRoundPlus:
             return LucideIcon_UserRoundPlus.closedPath
+        case .userRoundQuestionMark:
+            return LucideIcon_UserRoundQuestionMark.closedPath
         case .userRoundSearch:
             return LucideIcon_UserRoundSearch.closedPath
         case .userRoundShield:
@@ -15211,6 +15300,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Wand.closedPath
         case .wandSparkles:
             return LucideIcon_WandSparkles.closedPath
+        case .wardrobe:
+            return LucideIcon_Wardrobe.closedPath
         case .warehouse:
             return LucideIcon_Warehouse.closedPath
         case .warehouseWaves:
@@ -19371,6 +19462,9 @@ public struct Lucide {
     /// Circle Dollar Sign icon
     public static let circleDollarSign: LucideShape = LucideShape(combined: LucideIcon_CircleDollarSign.combinedPath, open: LucideIcon_CircleDollarSign.openPath, closed: LucideIcon_CircleDollarSign.closedPath)
 
+    /// Circle Dollar Sign Off icon
+    public static let circleDollarSignOff: LucideShape = LucideShape(combined: LucideIcon_CircleDollarSignOff.combinedPath, open: LucideIcon_CircleDollarSignOff.openPath, closed: LucideIcon_CircleDollarSignOff.closedPath)
+
     /// Circle Dot icon
     public static let circleDot: LucideShape = LucideShape(combined: LucideIcon_CircleDot.combinedPath, open: LucideIcon_CircleDot.openPath, closed: LucideIcon_CircleDot.closedPath)
 
@@ -19530,6 +19624,9 @@ public struct Lucide {
     /// Circle Small icon
     public static let circleSmall: LucideShape = LucideShape(combined: LucideIcon_CircleSmall.combinedPath, open: LucideIcon_CircleSmall.openPath, closed: LucideIcon_CircleSmall.closedPath)
 
+    /// Circle Small Off icon
+    public static let circleSmallOff: LucideShape = LucideShape(combined: LucideIcon_CircleSmallOff.combinedPath, open: LucideIcon_CircleSmallOff.openPath, closed: LucideIcon_CircleSmallOff.closedPath)
+
     /// Circle Speed Lines icon
     public static let circleSpeedLines: LucideShape = LucideShape(combined: LucideIcon_CircleSpeedLines.combinedPath, open: LucideIcon_CircleSpeedLines.openPath, closed: LucideIcon_CircleSpeedLines.closedPath)
 
@@ -19547,6 +19644,9 @@ public struct Lucide {
 
     /// Circle X icon
     public static let circleX: LucideShape = LucideShape(combined: LucideIcon_CircleX.combinedPath, open: LucideIcon_CircleX.openPath, closed: LucideIcon_CircleX.closedPath)
+
+    /// Circles Small icon
+    public static let circlesSmall: LucideShape = LucideShape(combined: LucideIcon_CirclesSmall.combinedPath, open: LucideIcon_CirclesSmall.openPath, closed: LucideIcon_CirclesSmall.closedPath)
 
     /// Circuit Board icon
     public static let circuitBoard: LucideShape = LucideShape(combined: LucideIcon_CircuitBoard.combinedPath, open: LucideIcon_CircuitBoard.openPath, closed: LucideIcon_CircuitBoard.closedPath)
@@ -19664,6 +19764,9 @@ public struct Lucide {
 
     /// Clock Plus icon
     public static let clockPlus: LucideShape = LucideShape(combined: LucideIcon_ClockPlus.combinedPath, open: LucideIcon_ClockPlus.openPath, closed: LucideIcon_ClockPlus.closedPath)
+
+    /// Clock X icon
+    public static let clockX: LucideShape = LucideShape(combined: LucideIcon_ClockX.combinedPath, open: LucideIcon_ClockX.openPath, closed: LucideIcon_ClockX.closedPath)
 
     /// Closed Caption icon
     public static let closedCaption: LucideShape = LucideShape(combined: LucideIcon_ClosedCaption.combinedPath, open: LucideIcon_ClosedCaption.openPath, closed: LucideIcon_ClosedCaption.closedPath)
@@ -20103,6 +20206,9 @@ public struct Lucide {
     /// Drumstick icon
     public static let drumstick: LucideShape = LucideShape(combined: LucideIcon_Drumstick.combinedPath, open: LucideIcon_Drumstick.openPath, closed: LucideIcon_Drumstick.closedPath)
 
+    /// Duck icon
+    public static let duck: LucideShape = LucideShape(combined: LucideIcon_Duck.combinedPath, open: LucideIcon_Duck.openPath, closed: LucideIcon_Duck.closedPath)
+
     /// Dumbbell icon
     public static let dumbbell: LucideShape = LucideShape(combined: LucideIcon_Dumbbell.combinedPath, open: LucideIcon_Dumbbell.openPath, closed: LucideIcon_Dumbbell.closedPath)
 
@@ -20499,6 +20605,9 @@ public struct Lucide {
     /// Folder Bookmark icon
     public static let folderBookmark: LucideShape = LucideShape(combined: LucideIcon_FolderBookmark.combinedPath, open: LucideIcon_FolderBookmark.openPath, closed: LucideIcon_FolderBookmark.closedPath)
 
+    /// Folder Box icon
+    public static let folderBox: LucideShape = LucideShape(combined: LucideIcon_FolderBox.combinedPath, open: LucideIcon_FolderBox.openPath, closed: LucideIcon_FolderBox.closedPath)
+
     /// Folder Check icon
     public static let folderCheck: LucideShape = LucideShape(combined: LucideIcon_FolderCheck.combinedPath, open: LucideIcon_FolderCheck.openPath, closed: LucideIcon_FolderCheck.closedPath)
 
@@ -20864,6 +20973,9 @@ public struct Lucide {
 
     /// Hammer icon
     public static let hammer: LucideShape = LucideShape(combined: LucideIcon_Hammer.combinedPath, open: LucideIcon_Hammer.openPath, closed: LucideIcon_Hammer.closedPath)
+
+    /// Hammer Ball Peen icon
+    public static let hammerBallPeen: LucideShape = LucideShape(combined: LucideIcon_HammerBallPeen.combinedPath, open: LucideIcon_HammerBallPeen.openPath, closed: LucideIcon_HammerBallPeen.closedPath)
 
     /// Hand icon
     public static let hand: LucideShape = LucideShape(combined: LucideIcon_Hand.combinedPath, open: LucideIcon_Hand.openPath, closed: LucideIcon_Hand.closedPath)
@@ -22962,6 +23074,9 @@ public struct Lucide {
     /// Shield icon
     public static let shield: LucideShape = LucideShape(combined: LucideIcon_Shield.combinedPath, open: LucideIcon_Shield.openPath, closed: LucideIcon_Shield.closedPath)
 
+    /// Shield Arrow Right Enter icon
+    public static let shieldArrowRightEnter: LucideShape = LucideShape(combined: LucideIcon_ShieldArrowRightEnter.combinedPath, open: LucideIcon_ShieldArrowRightEnter.openPath, closed: LucideIcon_ShieldArrowRightEnter.closedPath)
+
     /// Shield Ban icon
     public static let shieldBan: LucideShape = LucideShape(combined: LucideIcon_ShieldBan.combinedPath, open: LucideIcon_ShieldBan.openPath, closed: LucideIcon_ShieldBan.closedPath)
 
@@ -23796,6 +23911,9 @@ public struct Lucide {
     /// Table Columns Split icon
     public static let tableColumnsSplit: LucideShape = LucideShape(combined: LucideIcon_TableColumnsSplit.combinedPath, open: LucideIcon_TableColumnsSplit.openPath, closed: LucideIcon_TableColumnsSplit.closedPath)
 
+    /// Table Dictionary icon
+    public static let tableDictionary: LucideShape = LucideShape(combined: LucideIcon_TableDictionary.combinedPath, open: LucideIcon_TableDictionary.openPath, closed: LucideIcon_TableDictionary.closedPath)
+
     /// Table Of Contents icon
     public static let tableOfContents: LucideShape = LucideShape(combined: LucideIcon_TableOfContents.combinedPath, open: LucideIcon_TableOfContents.openPath, closed: LucideIcon_TableOfContents.closedPath)
 
@@ -24093,6 +24211,9 @@ public struct Lucide {
     /// Trophy icon
     public static let trophy: LucideShape = LucideShape(combined: LucideIcon_Trophy.combinedPath, open: LucideIcon_Trophy.openPath, closed: LucideIcon_Trophy.closedPath)
 
+    /// Trowel icon
+    public static let trowel: LucideShape = LucideShape(combined: LucideIcon_Trowel.combinedPath, open: LucideIcon_Trowel.openPath, closed: LucideIcon_Trowel.closedPath)
+
     /// Truck icon
     public static let truck: LucideShape = LucideShape(combined: LucideIcon_Truck.combinedPath, open: LucideIcon_Truck.openPath, closed: LucideIcon_Truck.closedPath)
 
@@ -24192,6 +24313,9 @@ public struct Lucide {
     /// User Plus icon
     public static let userPlus: LucideShape = LucideShape(combined: LucideIcon_UserPlus.combinedPath, open: LucideIcon_UserPlus.openPath, closed: LucideIcon_UserPlus.closedPath)
 
+    /// User Question Mark icon
+    public static let userQuestionMark: LucideShape = LucideShape(combined: LucideIcon_UserQuestionMark.combinedPath, open: LucideIcon_UserQuestionMark.openPath, closed: LucideIcon_UserQuestionMark.closedPath)
+
     /// User Round icon
     public static let userRound: LucideShape = LucideShape(combined: LucideIcon_UserRound.combinedPath, open: LucideIcon_UserRound.openPath, closed: LucideIcon_UserRound.closedPath)
 
@@ -24224,6 +24348,9 @@ public struct Lucide {
 
     /// User Round Plus icon
     public static let userRoundPlus: LucideShape = LucideShape(combined: LucideIcon_UserRoundPlus.combinedPath, open: LucideIcon_UserRoundPlus.openPath, closed: LucideIcon_UserRoundPlus.closedPath)
+
+    /// User Round Question Mark icon
+    public static let userRoundQuestionMark: LucideShape = LucideShape(combined: LucideIcon_UserRoundQuestionMark.combinedPath, open: LucideIcon_UserRoundQuestionMark.openPath, closed: LucideIcon_UserRoundQuestionMark.closedPath)
 
     /// User Round Search icon
     public static let userRoundSearch: LucideShape = LucideShape(combined: LucideIcon_UserRoundSearch.combinedPath, open: LucideIcon_UserRoundSearch.openPath, closed: LucideIcon_UserRoundSearch.closedPath)
@@ -24368,6 +24495,9 @@ public struct Lucide {
 
     /// Wand Sparkles icon
     public static let wandSparkles: LucideShape = LucideShape(combined: LucideIcon_WandSparkles.combinedPath, open: LucideIcon_WandSparkles.openPath, closed: LucideIcon_WandSparkles.closedPath)
+
+    /// Wardrobe icon
+    public static let wardrobe: LucideShape = LucideShape(combined: LucideIcon_Wardrobe.combinedPath, open: LucideIcon_Wardrobe.openPath, closed: LucideIcon_Wardrobe.closedPath)
 
     /// Warehouse icon
     public static let warehouse: LucideShape = LucideShape(combined: LucideIcon_Warehouse.combinedPath, open: LucideIcon_Warehouse.openPath, closed: LucideIcon_Warehouse.closedPath)
@@ -25672,10 +25802,10 @@ public struct LucideLab {
 /// Version information for LucideSwift
 public struct LucideVersions {
     /// The version of the LucideSwift library (from git tags)
-    public static let libraryVersion = "0.9.47"
+    public static let libraryVersion = "0.9.48"
     
     /// The version of upstream Lucide Icons bundled with this release
-    public static let lucideVersion = "1.91.0"
+    public static let lucideVersion = "1.92.0"
     
     /// The version of upstream Lucide Lab icons bundled with this release
     public static let lucideLabVersion = "34b6526d0a67bbe67b8a54b9b101018b1377ef28"
