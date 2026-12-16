@@ -3,8 +3,8 @@
 //  LucideSwift
 //
 //  Auto-generated from Lucide Icons using SVGPath
-//  Library Version: 0.9.48
-//  Lucide Icons Version: 1.92.0
+//  Library Version: 0.9.49
+//  Lucide Icons Version: 1.93.0
 //  Lucide Lab Version: 34b6526d0a67bbe67b8a54b9b101018b1377ef28
 //  DO NOT EDIT MANUALLY
 //
@@ -1120,6 +1120,7 @@ public enum LucideIconName: String, CaseIterable {
     case layoutTemplate
     case leaf
     case leafyGreen
+    case leather
     case lectern
     case lens
     case lensConcave
@@ -4428,6 +4429,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Leaf.combinedPath
         case .leafyGreen:
             return LucideIcon_LeafyGreen.combinedPath
+        case .leather:
+            return LucideIcon_Leather.combinedPath
         case .lectern:
             return LucideIcon_Lectern.combinedPath
         case .lens:
@@ -8830,6 +8833,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Leaf.openPath
         case .leafyGreen:
             return LucideIcon_LeafyGreen.openPath
+        case .leather:
+            return LucideIcon_Leather.openPath
         case .lectern:
             return LucideIcon_Lectern.openPath
         case .lens:
@@ -13232,6 +13237,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Leaf.closedPath
         case .leafyGreen:
             return LucideIcon_LeafyGreen.closedPath
+        case .leather:
+            return LucideIcon_Leather.closedPath
         case .lectern:
             return LucideIcon_Lectern.closedPath
         case .lens:
@@ -21394,6 +21401,9 @@ public struct Lucide {
     /// Leafy Green icon
     public static let leafyGreen: LucideShape = LucideShape(combined: LucideIcon_LeafyGreen.combinedPath, open: LucideIcon_LeafyGreen.openPath, closed: LucideIcon_LeafyGreen.closedPath)
 
+    /// Leather icon
+    public static let leather: LucideShape = LucideShape(combined: LucideIcon_Leather.combinedPath, open: LucideIcon_Leather.openPath, closed: LucideIcon_Leather.closedPath)
+
     /// Lectern icon
     public static let lectern: LucideShape = LucideShape(combined: LucideIcon_Lectern.combinedPath, open: LucideIcon_Lectern.openPath, closed: LucideIcon_Lectern.closedPath)
 
@@ -25802,10 +25812,10 @@ public struct LucideLab {
 /// Version information for LucideSwift
 public struct LucideVersions {
     /// The version of the LucideSwift library (from git tags)
-    public static let libraryVersion = "0.9.48"
+    public static let libraryVersion = "0.9.49"
     
     /// The version of upstream Lucide Icons bundled with this release
-    public static let lucideVersion = "1.92.0"
+    public static let lucideVersion = "1.93.0"
     
     /// The version of upstream Lucide Lab icons bundled with this release
     public static let lucideLabVersion = "34b6526d0a67bbe67b8a54b9b101018b1377ef28"
