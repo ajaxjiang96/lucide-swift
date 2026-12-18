@@ -3,8 +3,8 @@
 //  LucideSwift
 //
 //  Auto-generated from Lucide Icons using SVGPath
-//  Library Version: 0.9.49
-//  Lucide Icons Version: 1.93.0
+//  Library Version: 0.9.50
+//  Lucide Icons Version: 1.94.0
 //  Lucide Lab Version: 34b6526d0a67bbe67b8a54b9b101018b1377ef28
 //  DO NOT EDIT MANUALLY
 //
@@ -734,6 +734,7 @@ public enum LucideIconName: String, CaseIterable {
     case earthLock
     case eclipse
     case egg
+    case eggCrack
     case eggFried
     case eggOff
     case eighthNote
@@ -3657,6 +3658,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Eclipse.combinedPath
         case .egg:
             return LucideIcon_Egg.combinedPath
+        case .eggCrack:
+            return LucideIcon_EggCrack.combinedPath
         case .eggFried:
             return LucideIcon_EggFried.combinedPath
         case .eggOff:
@@ -8061,6 +8064,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Eclipse.openPath
         case .egg:
             return LucideIcon_Egg.openPath
+        case .eggCrack:
+            return LucideIcon_EggCrack.openPath
         case .eggFried:
             return LucideIcon_EggFried.openPath
         case .eggOff:
@@ -12465,6 +12470,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Eclipse.closedPath
         case .egg:
             return LucideIcon_Egg.closedPath
+        case .eggCrack:
+            return LucideIcon_EggCrack.closedPath
         case .eggFried:
             return LucideIcon_EggFried.closedPath
         case .eggOff:
@@ -20243,6 +20250,9 @@ public struct Lucide {
     /// Egg icon
     public static let egg: LucideShape = LucideShape(combined: LucideIcon_Egg.combinedPath, open: LucideIcon_Egg.openPath, closed: LucideIcon_Egg.closedPath)
 
+    /// Egg Crack icon
+    public static let eggCrack: LucideShape = LucideShape(combined: LucideIcon_EggCrack.combinedPath, open: LucideIcon_EggCrack.openPath, closed: LucideIcon_EggCrack.closedPath)
+
     /// Egg Fried icon
     public static let eggFried: LucideShape = LucideShape(combined: LucideIcon_EggFried.combinedPath, open: LucideIcon_EggFried.openPath, closed: LucideIcon_EggFried.closedPath)
 
@@ -25812,10 +25822,10 @@ public struct LucideLab {
 /// Version information for LucideSwift
 public struct LucideVersions {
     /// The version of the LucideSwift library (from git tags)
-    public static let libraryVersion = "0.9.49"
+    public static let libraryVersion = "0.9.50"
     
     /// The version of upstream Lucide Icons bundled with this release
-    public static let lucideVersion = "1.93.0"
+    public static let lucideVersion = "1.94.0"
     
     /// The version of upstream Lucide Lab icons bundled with this release
     public static let lucideLabVersion = "34b6526d0a67bbe67b8a54b9b101018b1377ef28"
