@@ -3,8 +3,8 @@
 //  LucideSwift
 //
 //  Auto-generated from Lucide Icons using SVGPath
-//  Library Version: 0.9.50
-//  Lucide Icons Version: 1.94.0
+//  Library Version: 0.9.51
+//  Lucide Icons Version: 1.95.0
 //  Lucide Lab Version: 34b6526d0a67bbe67b8a54b9b101018b1377ef28
 //  DO NOT EDIT MANUALLY
 //
@@ -1097,6 +1097,8 @@ public enum LucideIconName: String, CaseIterable {
     case laptop
     case laptopMinimal
     case laptopMinimalCheck
+    case laptopMinimalOff
+    case laptopMinimalX
     case laser
     case lasso
     case lassoSelect
@@ -1122,6 +1124,7 @@ public enum LucideIconName: String, CaseIterable {
     case leaf
     case leafyGreen
     case leather
+    case leatherOff
     case lectern
     case lens
     case lensConcave
@@ -1442,6 +1445,7 @@ public enum LucideIconName: String, CaseIterable {
     case panelsTopLeft
     case paperBag
     case paperclip
+    case parallelogram
     case parasol
     case parentheses
     case park
@@ -1658,6 +1662,7 @@ public enum LucideIconName: String, CaseIterable {
     case searchCheck
     case searchCode
     case searchExclamationPoint
+    case searchPlus
     case searchSlash
     case searchSparkles
     case searchX
@@ -4384,6 +4389,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_LaptopMinimal.combinedPath
         case .laptopMinimalCheck:
             return LucideIcon_LaptopMinimalCheck.combinedPath
+        case .laptopMinimalOff:
+            return LucideIcon_LaptopMinimalOff.combinedPath
+        case .laptopMinimalX:
+            return LucideIcon_LaptopMinimalX.combinedPath
         case .laser:
             return LucideIcon_Laser.combinedPath
         case .lasso:
@@ -4434,6 +4443,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_LeafyGreen.combinedPath
         case .leather:
             return LucideIcon_Leather.combinedPath
+        case .leatherOff:
+            return LucideIcon_LeatherOff.combinedPath
         case .lectern:
             return LucideIcon_Lectern.combinedPath
         case .lens:
@@ -5074,6 +5085,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_PaperBag.combinedPath
         case .paperclip:
             return LucideIcon_Paperclip.combinedPath
+        case .parallelogram:
+            return LucideIcon_Parallelogram.combinedPath
         case .parasol:
             return LucideIcon_Parasol.combinedPath
         case .parentheses:
@@ -5506,6 +5519,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_SearchCode.combinedPath
         case .searchExclamationPoint:
             return LucideIcon_SearchExclamationPoint.combinedPath
+        case .searchPlus:
+            return LucideIcon_SearchPlus.combinedPath
         case .searchSlash:
             return LucideIcon_SearchSlash.combinedPath
         case .searchSparkles:
@@ -8790,6 +8805,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_LaptopMinimal.openPath
         case .laptopMinimalCheck:
             return LucideIcon_LaptopMinimalCheck.openPath
+        case .laptopMinimalOff:
+            return LucideIcon_LaptopMinimalOff.openPath
+        case .laptopMinimalX:
+            return LucideIcon_LaptopMinimalX.openPath
         case .laser:
             return LucideIcon_Laser.openPath
         case .lasso:
@@ -8840,6 +8859,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_LeafyGreen.openPath
         case .leather:
             return LucideIcon_Leather.openPath
+        case .leatherOff:
+            return LucideIcon_LeatherOff.openPath
         case .lectern:
             return LucideIcon_Lectern.openPath
         case .lens:
@@ -9480,6 +9501,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_PaperBag.openPath
         case .paperclip:
             return LucideIcon_Paperclip.openPath
+        case .parallelogram:
+            return LucideIcon_Parallelogram.openPath
         case .parasol:
             return LucideIcon_Parasol.openPath
         case .parentheses:
@@ -9912,6 +9935,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_SearchCode.openPath
         case .searchExclamationPoint:
             return LucideIcon_SearchExclamationPoint.openPath
+        case .searchPlus:
+            return LucideIcon_SearchPlus.openPath
         case .searchSlash:
             return LucideIcon_SearchSlash.openPath
         case .searchSparkles:
@@ -13196,6 +13221,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_LaptopMinimal.closedPath
         case .laptopMinimalCheck:
             return LucideIcon_LaptopMinimalCheck.closedPath
+        case .laptopMinimalOff:
+            return LucideIcon_LaptopMinimalOff.closedPath
+        case .laptopMinimalX:
+            return LucideIcon_LaptopMinimalX.closedPath
         case .laser:
             return LucideIcon_Laser.closedPath
         case .lasso:
@@ -13246,6 +13275,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_LeafyGreen.closedPath
         case .leather:
             return LucideIcon_Leather.closedPath
+        case .leatherOff:
+            return LucideIcon_LeatherOff.closedPath
         case .lectern:
             return LucideIcon_Lectern.closedPath
         case .lens:
@@ -13886,6 +13917,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_PaperBag.closedPath
         case .paperclip:
             return LucideIcon_Paperclip.closedPath
+        case .parallelogram:
+            return LucideIcon_Parallelogram.closedPath
         case .parasol:
             return LucideIcon_Parasol.closedPath
         case .parentheses:
@@ -14318,6 +14351,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_SearchCode.closedPath
         case .searchExclamationPoint:
             return LucideIcon_SearchExclamationPoint.closedPath
+        case .searchPlus:
+            return LucideIcon_SearchPlus.closedPath
         case .searchSlash:
             return LucideIcon_SearchSlash.closedPath
         case .searchSparkles:
@@ -21339,6 +21374,12 @@ public struct Lucide {
     /// Laptop Minimal Check icon
     public static let laptopMinimalCheck: LucideShape = LucideShape(combined: LucideIcon_LaptopMinimalCheck.combinedPath, open: LucideIcon_LaptopMinimalCheck.openPath, closed: LucideIcon_LaptopMinimalCheck.closedPath)
 
+    /// Laptop Minimal Off icon
+    public static let laptopMinimalOff: LucideShape = LucideShape(combined: LucideIcon_LaptopMinimalOff.combinedPath, open: LucideIcon_LaptopMinimalOff.openPath, closed: LucideIcon_LaptopMinimalOff.closedPath)
+
+    /// Laptop Minimal X icon
+    public static let laptopMinimalX: LucideShape = LucideShape(combined: LucideIcon_LaptopMinimalX.combinedPath, open: LucideIcon_LaptopMinimalX.openPath, closed: LucideIcon_LaptopMinimalX.closedPath)
+
     /// Laser icon
     public static let laser: LucideShape = LucideShape(combined: LucideIcon_Laser.combinedPath, open: LucideIcon_Laser.openPath, closed: LucideIcon_Laser.closedPath)
 
@@ -21413,6 +21454,9 @@ public struct Lucide {
 
     /// Leather icon
     public static let leather: LucideShape = LucideShape(combined: LucideIcon_Leather.combinedPath, open: LucideIcon_Leather.openPath, closed: LucideIcon_Leather.closedPath)
+
+    /// Leather Off icon
+    public static let leatherOff: LucideShape = LucideShape(combined: LucideIcon_LeatherOff.combinedPath, open: LucideIcon_LeatherOff.openPath, closed: LucideIcon_LeatherOff.closedPath)
 
     /// Lectern icon
     public static let lectern: LucideShape = LucideShape(combined: LucideIcon_Lectern.combinedPath, open: LucideIcon_Lectern.openPath, closed: LucideIcon_Lectern.closedPath)
@@ -22374,6 +22418,9 @@ public struct Lucide {
     /// Paperclip icon
     public static let paperclip: LucideShape = LucideShape(combined: LucideIcon_Paperclip.combinedPath, open: LucideIcon_Paperclip.openPath, closed: LucideIcon_Paperclip.closedPath)
 
+    /// Parallelogram icon
+    public static let parallelogram: LucideShape = LucideShape(combined: LucideIcon_Parallelogram.combinedPath, open: LucideIcon_Parallelogram.openPath, closed: LucideIcon_Parallelogram.closedPath)
+
     /// Parasol icon
     public static let parasol: LucideShape = LucideShape(combined: LucideIcon_Parasol.combinedPath, open: LucideIcon_Parasol.openPath, closed: LucideIcon_Parasol.closedPath)
 
@@ -23021,6 +23068,9 @@ public struct Lucide {
 
     /// Search Exclamation Point icon
     public static let searchExclamationPoint: LucideShape = LucideShape(combined: LucideIcon_SearchExclamationPoint.combinedPath, open: LucideIcon_SearchExclamationPoint.openPath, closed: LucideIcon_SearchExclamationPoint.closedPath)
+
+    /// Search Plus icon
+    public static let searchPlus: LucideShape = LucideShape(combined: LucideIcon_SearchPlus.combinedPath, open: LucideIcon_SearchPlus.openPath, closed: LucideIcon_SearchPlus.closedPath)
 
     /// Search Slash icon
     public static let searchSlash: LucideShape = LucideShape(combined: LucideIcon_SearchSlash.combinedPath, open: LucideIcon_SearchSlash.openPath, closed: LucideIcon_SearchSlash.closedPath)
@@ -25822,10 +25872,10 @@ public struct LucideLab {
 /// Version information for LucideSwift
 public struct LucideVersions {
     /// The version of the LucideSwift library (from git tags)
-    public static let libraryVersion = "0.9.50"
+    public static let libraryVersion = "0.9.51"
     
     /// The version of upstream Lucide Icons bundled with this release
-    public static let lucideVersion = "1.94.0"
+    public static let lucideVersion = "1.95.0"
     
     /// The version of upstream Lucide Lab icons bundled with this release
     public static let lucideLabVersion = "34b6526d0a67bbe67b8a54b9b101018b1377ef28"
