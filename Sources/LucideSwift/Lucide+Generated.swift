@@ -3,8 +3,8 @@
 //  LucideSwift
 //
 //  Auto-generated from Lucide Icons using SVGPath
-//  Library Version: 0.9.51
-//  Lucide Icons Version: 1.95.0
+//  Library Version: 0.9.52
+//  Lucide Icons Version: 1.96.0
 //  Lucide Lab Version: 34b6526d0a67bbe67b8a54b9b101018b1377ef28
 //  DO NOT EDIT MANUALLY
 //
@@ -151,6 +151,7 @@ public enum LucideIconName: String, CaseIterable {
     case badgeInfo
     case badgeJapaneseYen
     case badgeMinus
+    case badgeOff
     case badgePercent
     case badgePlus
     case badgePoundSterling
@@ -328,7 +329,10 @@ public enum LucideIconName: String, CaseIterable {
     case calendarChevronsRight
     case calendarClock
     case calendarCog
+    case calendarDayFirst
+    case calendarDayLast
     case calendarDays
+    case calendarDot
     case calendarFold
     case calendarHeart
     case calendarMinus
@@ -360,7 +364,9 @@ public enum LucideIconName: String, CaseIterable {
     case car
     case carBattery
     case carFront
+    case carPlug
     case carTaxiFront
+    case carZap
     case caravan
     case cardSim
     case caretsFromAxisDashedHorizontal
@@ -1975,6 +1981,7 @@ public enum LucideIconName: String, CaseIterable {
     case tabletSmartphone
     case tablets
     case tag
+    case tagCog
     case tagPlus
     case tagX
     case tags
@@ -2092,6 +2099,7 @@ public enum LucideIconName: String, CaseIterable {
     case usbCPort
     case user
     case userCheck
+    case userClock
     case userCog
     case userExclamationPoint
     case userGroup
@@ -2497,6 +2505,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BadgeJapaneseYen.combinedPath
         case .badgeMinus:
             return LucideIcon_BadgeMinus.combinedPath
+        case .badgeOff:
+            return LucideIcon_BadgeOff.combinedPath
         case .badgePercent:
             return LucideIcon_BadgePercent.combinedPath
         case .badgePlus:
@@ -2851,8 +2861,14 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CalendarClock.combinedPath
         case .calendarCog:
             return LucideIcon_CalendarCog.combinedPath
+        case .calendarDayFirst:
+            return LucideIcon_CalendarDayFirst.combinedPath
+        case .calendarDayLast:
+            return LucideIcon_CalendarDayLast.combinedPath
         case .calendarDays:
             return LucideIcon_CalendarDays.combinedPath
+        case .calendarDot:
+            return LucideIcon_CalendarDot.combinedPath
         case .calendarFold:
             return LucideIcon_CalendarFold.combinedPath
         case .calendarHeart:
@@ -2915,8 +2931,12 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CarBattery.combinedPath
         case .carFront:
             return LucideIcon_CarFront.combinedPath
+        case .carPlug:
+            return LucideIcon_CarPlug.combinedPath
         case .carTaxiFront:
             return LucideIcon_CarTaxiFront.combinedPath
+        case .carZap:
+            return LucideIcon_CarZap.combinedPath
         case .caravan:
             return LucideIcon_Caravan.combinedPath
         case .cardSim:
@@ -6145,6 +6165,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Tablets.combinedPath
         case .tag:
             return LucideIcon_Tag.combinedPath
+        case .tagCog:
+            return LucideIcon_TagCog.combinedPath
         case .tagPlus:
             return LucideIcon_TagPlus.combinedPath
         case .tagX:
@@ -6379,6 +6401,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_User.combinedPath
         case .userCheck:
             return LucideIcon_UserCheck.combinedPath
+        case .userClock:
+            return LucideIcon_UserClock.combinedPath
         case .userCog:
             return LucideIcon_UserCog.combinedPath
         case .userExclamationPoint:
@@ -6913,6 +6937,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BadgeJapaneseYen.openPath
         case .badgeMinus:
             return LucideIcon_BadgeMinus.openPath
+        case .badgeOff:
+            return LucideIcon_BadgeOff.openPath
         case .badgePercent:
             return LucideIcon_BadgePercent.openPath
         case .badgePlus:
@@ -7267,8 +7293,14 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CalendarClock.openPath
         case .calendarCog:
             return LucideIcon_CalendarCog.openPath
+        case .calendarDayFirst:
+            return LucideIcon_CalendarDayFirst.openPath
+        case .calendarDayLast:
+            return LucideIcon_CalendarDayLast.openPath
         case .calendarDays:
             return LucideIcon_CalendarDays.openPath
+        case .calendarDot:
+            return LucideIcon_CalendarDot.openPath
         case .calendarFold:
             return LucideIcon_CalendarFold.openPath
         case .calendarHeart:
@@ -7331,8 +7363,12 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CarBattery.openPath
         case .carFront:
             return LucideIcon_CarFront.openPath
+        case .carPlug:
+            return LucideIcon_CarPlug.openPath
         case .carTaxiFront:
             return LucideIcon_CarTaxiFront.openPath
+        case .carZap:
+            return LucideIcon_CarZap.openPath
         case .caravan:
             return LucideIcon_Caravan.openPath
         case .cardSim:
@@ -10561,6 +10597,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Tablets.openPath
         case .tag:
             return LucideIcon_Tag.openPath
+        case .tagCog:
+            return LucideIcon_TagCog.openPath
         case .tagPlus:
             return LucideIcon_TagPlus.openPath
         case .tagX:
@@ -10795,6 +10833,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_User.openPath
         case .userCheck:
             return LucideIcon_UserCheck.openPath
+        case .userClock:
+            return LucideIcon_UserClock.openPath
         case .userCog:
             return LucideIcon_UserCog.openPath
         case .userExclamationPoint:
@@ -11329,6 +11369,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BadgeJapaneseYen.closedPath
         case .badgeMinus:
             return LucideIcon_BadgeMinus.closedPath
+        case .badgeOff:
+            return LucideIcon_BadgeOff.closedPath
         case .badgePercent:
             return LucideIcon_BadgePercent.closedPath
         case .badgePlus:
@@ -11683,8 +11725,14 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CalendarClock.closedPath
         case .calendarCog:
             return LucideIcon_CalendarCog.closedPath
+        case .calendarDayFirst:
+            return LucideIcon_CalendarDayFirst.closedPath
+        case .calendarDayLast:
+            return LucideIcon_CalendarDayLast.closedPath
         case .calendarDays:
             return LucideIcon_CalendarDays.closedPath
+        case .calendarDot:
+            return LucideIcon_CalendarDot.closedPath
         case .calendarFold:
             return LucideIcon_CalendarFold.closedPath
         case .calendarHeart:
@@ -11747,8 +11795,12 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_CarBattery.closedPath
         case .carFront:
             return LucideIcon_CarFront.closedPath
+        case .carPlug:
+            return LucideIcon_CarPlug.closedPath
         case .carTaxiFront:
             return LucideIcon_CarTaxiFront.closedPath
+        case .carZap:
+            return LucideIcon_CarZap.closedPath
         case .caravan:
             return LucideIcon_Caravan.closedPath
         case .cardSim:
@@ -14977,6 +15029,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Tablets.closedPath
         case .tag:
             return LucideIcon_Tag.closedPath
+        case .tagCog:
+            return LucideIcon_TagCog.closedPath
         case .tagPlus:
             return LucideIcon_TagPlus.closedPath
         case .tagX:
@@ -15211,6 +15265,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_User.closedPath
         case .userCheck:
             return LucideIcon_UserCheck.closedPath
+        case .userClock:
+            return LucideIcon_UserClock.closedPath
         case .userCog:
             return LucideIcon_UserCog.closedPath
         case .userExclamationPoint:
@@ -18536,6 +18592,9 @@ public struct Lucide {
     /// Badge Minus icon
     public static let badgeMinus: LucideShape = LucideShape(combined: LucideIcon_BadgeMinus.combinedPath, open: LucideIcon_BadgeMinus.openPath, closed: LucideIcon_BadgeMinus.closedPath)
 
+    /// Badge Off icon
+    public static let badgeOff: LucideShape = LucideShape(combined: LucideIcon_BadgeOff.combinedPath, open: LucideIcon_BadgeOff.openPath, closed: LucideIcon_BadgeOff.closedPath)
+
     /// Badge Percent icon
     public static let badgePercent: LucideShape = LucideShape(combined: LucideIcon_BadgePercent.combinedPath, open: LucideIcon_BadgePercent.openPath, closed: LucideIcon_BadgePercent.closedPath)
 
@@ -19067,8 +19126,17 @@ public struct Lucide {
     /// Calendar Cog icon
     public static let calendarCog: LucideShape = LucideShape(combined: LucideIcon_CalendarCog.combinedPath, open: LucideIcon_CalendarCog.openPath, closed: LucideIcon_CalendarCog.closedPath)
 
+    /// Calendar Day First icon
+    public static let calendarDayFirst: LucideShape = LucideShape(combined: LucideIcon_CalendarDayFirst.combinedPath, open: LucideIcon_CalendarDayFirst.openPath, closed: LucideIcon_CalendarDayFirst.closedPath)
+
+    /// Calendar Day Last icon
+    public static let calendarDayLast: LucideShape = LucideShape(combined: LucideIcon_CalendarDayLast.combinedPath, open: LucideIcon_CalendarDayLast.openPath, closed: LucideIcon_CalendarDayLast.closedPath)
+
     /// Calendar Days icon
     public static let calendarDays: LucideShape = LucideShape(combined: LucideIcon_CalendarDays.combinedPath, open: LucideIcon_CalendarDays.openPath, closed: LucideIcon_CalendarDays.closedPath)
+
+    /// Calendar Dot icon
+    public static let calendarDot: LucideShape = LucideShape(combined: LucideIcon_CalendarDot.combinedPath, open: LucideIcon_CalendarDot.openPath, closed: LucideIcon_CalendarDot.closedPath)
 
     /// Calendar Fold icon
     public static let calendarFold: LucideShape = LucideShape(combined: LucideIcon_CalendarFold.combinedPath, open: LucideIcon_CalendarFold.openPath, closed: LucideIcon_CalendarFold.closedPath)
@@ -19163,8 +19231,14 @@ public struct Lucide {
     /// Car Front icon
     public static let carFront: LucideShape = LucideShape(combined: LucideIcon_CarFront.combinedPath, open: LucideIcon_CarFront.openPath, closed: LucideIcon_CarFront.closedPath)
 
+    /// Car Plug icon
+    public static let carPlug: LucideShape = LucideShape(combined: LucideIcon_CarPlug.combinedPath, open: LucideIcon_CarPlug.openPath, closed: LucideIcon_CarPlug.closedPath)
+
     /// Car Taxi Front icon
     public static let carTaxiFront: LucideShape = LucideShape(combined: LucideIcon_CarTaxiFront.combinedPath, open: LucideIcon_CarTaxiFront.openPath, closed: LucideIcon_CarTaxiFront.closedPath)
+
+    /// Car Zap icon
+    public static let carZap: LucideShape = LucideShape(combined: LucideIcon_CarZap.combinedPath, open: LucideIcon_CarZap.openPath, closed: LucideIcon_CarZap.closedPath)
 
     /// Caravan icon
     public static let caravan: LucideShape = LucideShape(combined: LucideIcon_Caravan.combinedPath, open: LucideIcon_Caravan.openPath, closed: LucideIcon_Caravan.closedPath)
@@ -24008,6 +24082,9 @@ public struct Lucide {
     /// Tag icon
     public static let tag: LucideShape = LucideShape(combined: LucideIcon_Tag.combinedPath, open: LucideIcon_Tag.openPath, closed: LucideIcon_Tag.closedPath)
 
+    /// Tag Cog icon
+    public static let tagCog: LucideShape = LucideShape(combined: LucideIcon_TagCog.combinedPath, open: LucideIcon_TagCog.openPath, closed: LucideIcon_TagCog.closedPath)
+
     /// Tag Plus icon
     public static let tagPlus: LucideShape = LucideShape(combined: LucideIcon_TagPlus.combinedPath, open: LucideIcon_TagPlus.openPath, closed: LucideIcon_TagPlus.closedPath)
 
@@ -24358,6 +24435,9 @@ public struct Lucide {
 
     /// User Check icon
     public static let userCheck: LucideShape = LucideShape(combined: LucideIcon_UserCheck.combinedPath, open: LucideIcon_UserCheck.openPath, closed: LucideIcon_UserCheck.closedPath)
+
+    /// User Clock icon
+    public static let userClock: LucideShape = LucideShape(combined: LucideIcon_UserClock.combinedPath, open: LucideIcon_UserClock.openPath, closed: LucideIcon_UserClock.closedPath)
 
     /// User Cog icon
     public static let userCog: LucideShape = LucideShape(combined: LucideIcon_UserCog.combinedPath, open: LucideIcon_UserCog.openPath, closed: LucideIcon_UserCog.closedPath)
@@ -25872,10 +25952,10 @@ public struct LucideLab {
 /// Version information for LucideSwift
 public struct LucideVersions {
     /// The version of the LucideSwift library (from git tags)
-    public static let libraryVersion = "0.9.51"
+    public static let libraryVersion = "0.9.52"
     
     /// The version of upstream Lucide Icons bundled with this release
-    public static let lucideVersion = "1.95.0"
+    public static let lucideVersion = "1.96.0"
     
     /// The version of upstream Lucide Lab icons bundled with this release
     public static let lucideLabVersion = "34b6526d0a67bbe67b8a54b9b101018b1377ef28"
