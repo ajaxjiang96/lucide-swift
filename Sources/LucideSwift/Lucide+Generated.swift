@@ -3,8 +3,8 @@
 //  LucideSwift
 //
 //  Auto-generated from Lucide Icons using SVGPath
-//  Library Version: 0.9.52
-//  Lucide Icons Version: 1.96.0
+//  Library Version: 0.9.53
+//  Lucide Icons Version: 1.97.0
 //  Lucide Lab Version: 34b6526d0a67bbe67b8a54b9b101018b1377ef28
 //  DO NOT EDIT MANUALLY
 //
@@ -2061,6 +2061,7 @@ public enum LucideIconName: String, CaseIterable {
     case trash
     case trashLeaf
     case trashOff
+    case trashRotateCcw
     case treeDeciduous
     case treePalm
     case treePine
@@ -2132,8 +2133,10 @@ public enum LucideIconName: String, CaseIterable {
     case userX
     case users
     case usersCollaboration
+    case usersPlus
     case usersRound
     case usersRoundCollaboration
+    case usersRoundPlus
     case utensils
     case utensilsCrossed
     case utilityPole
@@ -6325,6 +6328,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TrashLeaf.combinedPath
         case .trashOff:
             return LucideIcon_TrashOff.combinedPath
+        case .trashRotateCcw:
+            return LucideIcon_TrashRotateCcw.combinedPath
         case .treeDeciduous:
             return LucideIcon_TreeDeciduous.combinedPath
         case .treePalm:
@@ -6467,10 +6472,14 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Users.combinedPath
         case .usersCollaboration:
             return LucideIcon_UsersCollaboration.combinedPath
+        case .usersPlus:
+            return LucideIcon_UsersPlus.combinedPath
         case .usersRound:
             return LucideIcon_UsersRound.combinedPath
         case .usersRoundCollaboration:
             return LucideIcon_UsersRoundCollaboration.combinedPath
+        case .usersRoundPlus:
+            return LucideIcon_UsersRoundPlus.combinedPath
         case .utensils:
             return LucideIcon_Utensils.combinedPath
         case .utensilsCrossed:
@@ -10757,6 +10766,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TrashLeaf.openPath
         case .trashOff:
             return LucideIcon_TrashOff.openPath
+        case .trashRotateCcw:
+            return LucideIcon_TrashRotateCcw.openPath
         case .treeDeciduous:
             return LucideIcon_TreeDeciduous.openPath
         case .treePalm:
@@ -10899,10 +10910,14 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Users.openPath
         case .usersCollaboration:
             return LucideIcon_UsersCollaboration.openPath
+        case .usersPlus:
+            return LucideIcon_UsersPlus.openPath
         case .usersRound:
             return LucideIcon_UsersRound.openPath
         case .usersRoundCollaboration:
             return LucideIcon_UsersRoundCollaboration.openPath
+        case .usersRoundPlus:
+            return LucideIcon_UsersRoundPlus.openPath
         case .utensils:
             return LucideIcon_Utensils.openPath
         case .utensilsCrossed:
@@ -15189,6 +15204,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TrashLeaf.closedPath
         case .trashOff:
             return LucideIcon_TrashOff.closedPath
+        case .trashRotateCcw:
+            return LucideIcon_TrashRotateCcw.closedPath
         case .treeDeciduous:
             return LucideIcon_TreeDeciduous.closedPath
         case .treePalm:
@@ -15331,10 +15348,14 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Users.closedPath
         case .usersCollaboration:
             return LucideIcon_UsersCollaboration.closedPath
+        case .usersPlus:
+            return LucideIcon_UsersPlus.closedPath
         case .usersRound:
             return LucideIcon_UsersRound.closedPath
         case .usersRoundCollaboration:
             return LucideIcon_UsersRoundCollaboration.closedPath
+        case .usersRoundPlus:
+            return LucideIcon_UsersRoundPlus.closedPath
         case .utensils:
             return LucideIcon_Utensils.closedPath
         case .utensilsCrossed:
@@ -24322,6 +24343,9 @@ public struct Lucide {
     /// Trash Off icon
     public static let trashOff: LucideShape = LucideShape(combined: LucideIcon_TrashOff.combinedPath, open: LucideIcon_TrashOff.openPath, closed: LucideIcon_TrashOff.closedPath)
 
+    /// Trash Rotate Ccw icon
+    public static let trashRotateCcw: LucideShape = LucideShape(combined: LucideIcon_TrashRotateCcw.combinedPath, open: LucideIcon_TrashRotateCcw.openPath, closed: LucideIcon_TrashRotateCcw.closedPath)
+
     /// Tree Deciduous icon
     public static let treeDeciduous: LucideShape = LucideShape(combined: LucideIcon_TreeDeciduous.combinedPath, open: LucideIcon_TreeDeciduous.openPath, closed: LucideIcon_TreeDeciduous.closedPath)
 
@@ -24535,11 +24559,17 @@ public struct Lucide {
     /// Users Collaboration icon
     public static let usersCollaboration: LucideShape = LucideShape(combined: LucideIcon_UsersCollaboration.combinedPath, open: LucideIcon_UsersCollaboration.openPath, closed: LucideIcon_UsersCollaboration.closedPath)
 
+    /// Users Plus icon
+    public static let usersPlus: LucideShape = LucideShape(combined: LucideIcon_UsersPlus.combinedPath, open: LucideIcon_UsersPlus.openPath, closed: LucideIcon_UsersPlus.closedPath)
+
     /// Users Round icon
     public static let usersRound: LucideShape = LucideShape(combined: LucideIcon_UsersRound.combinedPath, open: LucideIcon_UsersRound.openPath, closed: LucideIcon_UsersRound.closedPath)
 
     /// Users Round Collaboration icon
     public static let usersRoundCollaboration: LucideShape = LucideShape(combined: LucideIcon_UsersRoundCollaboration.combinedPath, open: LucideIcon_UsersRoundCollaboration.openPath, closed: LucideIcon_UsersRoundCollaboration.closedPath)
+
+    /// Users Round Plus icon
+    public static let usersRoundPlus: LucideShape = LucideShape(combined: LucideIcon_UsersRoundPlus.combinedPath, open: LucideIcon_UsersRoundPlus.openPath, closed: LucideIcon_UsersRoundPlus.closedPath)
 
     /// Utensils icon
     public static let utensils: LucideShape = LucideShape(combined: LucideIcon_Utensils.combinedPath, open: LucideIcon_Utensils.openPath, closed: LucideIcon_Utensils.closedPath)
@@ -25952,10 +25982,10 @@ public struct LucideLab {
 /// Version information for LucideSwift
 public struct LucideVersions {
     /// The version of the LucideSwift library (from git tags)
-    public static let libraryVersion = "0.9.52"
+    public static let libraryVersion = "0.9.53"
     
     /// The version of upstream Lucide Icons bundled with this release
-    public static let lucideVersion = "1.96.0"
+    public static let lucideVersion = "1.97.0"
     
     /// The version of upstream Lucide Lab icons bundled with this release
     public static let lucideLabVersion = "34b6526d0a67bbe67b8a54b9b101018b1377ef28"
