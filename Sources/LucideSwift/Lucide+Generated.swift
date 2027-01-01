@@ -3,8 +3,8 @@
 //  LucideSwift
 //
 //  Auto-generated from Lucide Icons using SVGPath
-//  Library Version: 0.9.53
-//  Lucide Icons Version: 1.97.0
+//  Library Version: 0.9.54
+//  Lucide Icons Version: 1.98.0
 //  Lucide Lab Version: 34b6526d0a67bbe67b8a54b9b101018b1377ef28
 //  DO NOT EDIT MANUALLY
 //
@@ -119,6 +119,7 @@ public enum LucideIconName: String, CaseIterable {
     case arrowsFromAxisDashedVertical
     case arrowsFromAxisHorizontal
     case arrowsFromAxisVertical
+    case arrowsOutVerticalInHorizontal
     case arrowsToAxisDashedHorizontal
     case arrowsToAxisDashedVertical
     case arrowsToAxisHorizontal
@@ -169,6 +170,7 @@ public enum LucideIconName: String, CaseIterable {
     case bandage
     case bangladeshiTaka
     case banknote
+    case banknoteArrowBendUpLeft
     case banknoteArrowDown
     case banknoteArrowUp
     case banknoteCheck
@@ -585,6 +587,7 @@ public enum LucideIconName: String, CaseIterable {
     case clockPlus
     case clockX
     case closedCaption
+    case clothesIron
     case cloud
     case cloudBackup
     case cloudCheck
@@ -881,6 +884,7 @@ public enum LucideIconName: String, CaseIterable {
     case folderLock
     case folderMinus
     case folderNetwork
+    case folderOff
     case folderOpen
     case folderOpenDot
     case folderOutput
@@ -1270,6 +1274,8 @@ public enum LucideIconName: String, CaseIterable {
     case mars
     case marsStroke
     case martini
+    case materialRoll
+    case materialRollOff
     case maximize
     case maximize2
     case medal
@@ -1749,6 +1755,7 @@ public enum LucideIconName: String, CaseIterable {
     case slidersVertical
     case smartphone
     case smartphoneCharging
+    case smartphoneMusic
     case smartphoneNfc
     case smartphoneUserRound
     case snail
@@ -2010,6 +2017,7 @@ public enum LucideIconName: String, CaseIterable {
     case textCursor
     case textCursorInput
     case textInitial
+    case textMargins
     case textPen
     case textQuote
     case textSearch
@@ -2174,6 +2182,11 @@ public enum LucideIconName: String, CaseIterable {
     case wandSparkles
     case wardrobe
     case warehouse
+    case warehouseArrowDown
+    case warehouseArrowUp
+    case warehouseLock
+    case warehouseOpened
+    case warehousePlug
     case warehouseWaves
     case washingMachine
     case watch
@@ -2444,6 +2457,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ArrowsFromAxisHorizontal.combinedPath
         case .arrowsFromAxisVertical:
             return LucideIcon_ArrowsFromAxisVertical.combinedPath
+        case .arrowsOutVerticalInHorizontal:
+            return LucideIcon_ArrowsOutVerticalInHorizontal.combinedPath
         case .arrowsToAxisDashedHorizontal:
             return LucideIcon_ArrowsToAxisDashedHorizontal.combinedPath
         case .arrowsToAxisDashedVertical:
@@ -2544,6 +2559,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BangladeshiTaka.combinedPath
         case .banknote:
             return LucideIcon_Banknote.combinedPath
+        case .banknoteArrowBendUpLeft:
+            return LucideIcon_BanknoteArrowBendUpLeft.combinedPath
         case .banknoteArrowDown:
             return LucideIcon_BanknoteArrowDown.combinedPath
         case .banknoteArrowUp:
@@ -3376,6 +3393,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ClockX.combinedPath
         case .closedCaption:
             return LucideIcon_ClosedCaption.combinedPath
+        case .clothesIron:
+            return LucideIcon_ClothesIron.combinedPath
         case .cloud:
             return LucideIcon_Cloud.combinedPath
         case .cloudBackup:
@@ -3968,6 +3987,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_FolderMinus.combinedPath
         case .folderNetwork:
             return LucideIcon_FolderNetwork.combinedPath
+        case .folderOff:
+            return LucideIcon_FolderOff.combinedPath
         case .folderOpen:
             return LucideIcon_FolderOpen.combinedPath
         case .folderOpenDot:
@@ -4746,6 +4767,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_MarsStroke.combinedPath
         case .martini:
             return LucideIcon_Martini.combinedPath
+        case .materialRoll:
+            return LucideIcon_MaterialRoll.combinedPath
+        case .materialRollOff:
+            return LucideIcon_MaterialRollOff.combinedPath
         case .maximize:
             return LucideIcon_Maximize.combinedPath
         case .maximize2:
@@ -5704,6 +5729,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Smartphone.combinedPath
         case .smartphoneCharging:
             return LucideIcon_SmartphoneCharging.combinedPath
+        case .smartphoneMusic:
+            return LucideIcon_SmartphoneMusic.combinedPath
         case .smartphoneNfc:
             return LucideIcon_SmartphoneNfc.combinedPath
         case .smartphoneUserRound:
@@ -6226,6 +6253,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TextCursorInput.combinedPath
         case .textInitial:
             return LucideIcon_TextInitial.combinedPath
+        case .textMargins:
+            return LucideIcon_TextMargins.combinedPath
         case .textPen:
             return LucideIcon_TextPen.combinedPath
         case .textQuote:
@@ -6554,6 +6583,16 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Wardrobe.combinedPath
         case .warehouse:
             return LucideIcon_Warehouse.combinedPath
+        case .warehouseArrowDown:
+            return LucideIcon_WarehouseArrowDown.combinedPath
+        case .warehouseArrowUp:
+            return LucideIcon_WarehouseArrowUp.combinedPath
+        case .warehouseLock:
+            return LucideIcon_WarehouseLock.combinedPath
+        case .warehouseOpened:
+            return LucideIcon_WarehouseOpened.combinedPath
+        case .warehousePlug:
+            return LucideIcon_WarehousePlug.combinedPath
         case .warehouseWaves:
             return LucideIcon_WarehouseWaves.combinedPath
         case .washingMachine:
@@ -6882,6 +6921,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ArrowsFromAxisHorizontal.openPath
         case .arrowsFromAxisVertical:
             return LucideIcon_ArrowsFromAxisVertical.openPath
+        case .arrowsOutVerticalInHorizontal:
+            return LucideIcon_ArrowsOutVerticalInHorizontal.openPath
         case .arrowsToAxisDashedHorizontal:
             return LucideIcon_ArrowsToAxisDashedHorizontal.openPath
         case .arrowsToAxisDashedVertical:
@@ -6982,6 +7023,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BangladeshiTaka.openPath
         case .banknote:
             return LucideIcon_Banknote.openPath
+        case .banknoteArrowBendUpLeft:
+            return LucideIcon_BanknoteArrowBendUpLeft.openPath
         case .banknoteArrowDown:
             return LucideIcon_BanknoteArrowDown.openPath
         case .banknoteArrowUp:
@@ -7814,6 +7857,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ClockX.openPath
         case .closedCaption:
             return LucideIcon_ClosedCaption.openPath
+        case .clothesIron:
+            return LucideIcon_ClothesIron.openPath
         case .cloud:
             return LucideIcon_Cloud.openPath
         case .cloudBackup:
@@ -8406,6 +8451,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_FolderMinus.openPath
         case .folderNetwork:
             return LucideIcon_FolderNetwork.openPath
+        case .folderOff:
+            return LucideIcon_FolderOff.openPath
         case .folderOpen:
             return LucideIcon_FolderOpen.openPath
         case .folderOpenDot:
@@ -9184,6 +9231,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_MarsStroke.openPath
         case .martini:
             return LucideIcon_Martini.openPath
+        case .materialRoll:
+            return LucideIcon_MaterialRoll.openPath
+        case .materialRollOff:
+            return LucideIcon_MaterialRollOff.openPath
         case .maximize:
             return LucideIcon_Maximize.openPath
         case .maximize2:
@@ -10142,6 +10193,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Smartphone.openPath
         case .smartphoneCharging:
             return LucideIcon_SmartphoneCharging.openPath
+        case .smartphoneMusic:
+            return LucideIcon_SmartphoneMusic.openPath
         case .smartphoneNfc:
             return LucideIcon_SmartphoneNfc.openPath
         case .smartphoneUserRound:
@@ -10664,6 +10717,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TextCursorInput.openPath
         case .textInitial:
             return LucideIcon_TextInitial.openPath
+        case .textMargins:
+            return LucideIcon_TextMargins.openPath
         case .textPen:
             return LucideIcon_TextPen.openPath
         case .textQuote:
@@ -10992,6 +11047,16 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Wardrobe.openPath
         case .warehouse:
             return LucideIcon_Warehouse.openPath
+        case .warehouseArrowDown:
+            return LucideIcon_WarehouseArrowDown.openPath
+        case .warehouseArrowUp:
+            return LucideIcon_WarehouseArrowUp.openPath
+        case .warehouseLock:
+            return LucideIcon_WarehouseLock.openPath
+        case .warehouseOpened:
+            return LucideIcon_WarehouseOpened.openPath
+        case .warehousePlug:
+            return LucideIcon_WarehousePlug.openPath
         case .warehouseWaves:
             return LucideIcon_WarehouseWaves.openPath
         case .washingMachine:
@@ -11320,6 +11385,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ArrowsFromAxisHorizontal.closedPath
         case .arrowsFromAxisVertical:
             return LucideIcon_ArrowsFromAxisVertical.closedPath
+        case .arrowsOutVerticalInHorizontal:
+            return LucideIcon_ArrowsOutVerticalInHorizontal.closedPath
         case .arrowsToAxisDashedHorizontal:
             return LucideIcon_ArrowsToAxisDashedHorizontal.closedPath
         case .arrowsToAxisDashedVertical:
@@ -11420,6 +11487,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_BangladeshiTaka.closedPath
         case .banknote:
             return LucideIcon_Banknote.closedPath
+        case .banknoteArrowBendUpLeft:
+            return LucideIcon_BanknoteArrowBendUpLeft.closedPath
         case .banknoteArrowDown:
             return LucideIcon_BanknoteArrowDown.closedPath
         case .banknoteArrowUp:
@@ -12252,6 +12321,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_ClockX.closedPath
         case .closedCaption:
             return LucideIcon_ClosedCaption.closedPath
+        case .clothesIron:
+            return LucideIcon_ClothesIron.closedPath
         case .cloud:
             return LucideIcon_Cloud.closedPath
         case .cloudBackup:
@@ -12844,6 +12915,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_FolderMinus.closedPath
         case .folderNetwork:
             return LucideIcon_FolderNetwork.closedPath
+        case .folderOff:
+            return LucideIcon_FolderOff.closedPath
         case .folderOpen:
             return LucideIcon_FolderOpen.closedPath
         case .folderOpenDot:
@@ -13622,6 +13695,10 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_MarsStroke.closedPath
         case .martini:
             return LucideIcon_Martini.closedPath
+        case .materialRoll:
+            return LucideIcon_MaterialRoll.closedPath
+        case .materialRollOff:
+            return LucideIcon_MaterialRollOff.closedPath
         case .maximize:
             return LucideIcon_Maximize.closedPath
         case .maximize2:
@@ -14580,6 +14657,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Smartphone.closedPath
         case .smartphoneCharging:
             return LucideIcon_SmartphoneCharging.closedPath
+        case .smartphoneMusic:
+            return LucideIcon_SmartphoneMusic.closedPath
         case .smartphoneNfc:
             return LucideIcon_SmartphoneNfc.closedPath
         case .smartphoneUserRound:
@@ -15102,6 +15181,8 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_TextCursorInput.closedPath
         case .textInitial:
             return LucideIcon_TextInitial.closedPath
+        case .textMargins:
+            return LucideIcon_TextMargins.closedPath
         case .textPen:
             return LucideIcon_TextPen.closedPath
         case .textQuote:
@@ -15430,6 +15511,16 @@ public enum LucideIconName: String, CaseIterable {
             return LucideIcon_Wardrobe.closedPath
         case .warehouse:
             return LucideIcon_Warehouse.closedPath
+        case .warehouseArrowDown:
+            return LucideIcon_WarehouseArrowDown.closedPath
+        case .warehouseArrowUp:
+            return LucideIcon_WarehouseArrowUp.closedPath
+        case .warehouseLock:
+            return LucideIcon_WarehouseLock.closedPath
+        case .warehouseOpened:
+            return LucideIcon_WarehouseOpened.closedPath
+        case .warehousePlug:
+            return LucideIcon_WarehousePlug.closedPath
         case .warehouseWaves:
             return LucideIcon_WarehouseWaves.closedPath
         case .washingMachine:
@@ -18517,6 +18608,9 @@ public struct Lucide {
     /// Arrows From Axis Vertical icon
     public static let arrowsFromAxisVertical: LucideShape = LucideShape(combined: LucideIcon_ArrowsFromAxisVertical.combinedPath, open: LucideIcon_ArrowsFromAxisVertical.openPath, closed: LucideIcon_ArrowsFromAxisVertical.closedPath)
 
+    /// Arrows Out Vertical In Horizontal icon
+    public static let arrowsOutVerticalInHorizontal: LucideShape = LucideShape(combined: LucideIcon_ArrowsOutVerticalInHorizontal.combinedPath, open: LucideIcon_ArrowsOutVerticalInHorizontal.openPath, closed: LucideIcon_ArrowsOutVerticalInHorizontal.closedPath)
+
     /// Arrows To Axis Dashed Horizontal icon
     public static let arrowsToAxisDashedHorizontal: LucideShape = LucideShape(combined: LucideIcon_ArrowsToAxisDashedHorizontal.combinedPath, open: LucideIcon_ArrowsToAxisDashedHorizontal.openPath, closed: LucideIcon_ArrowsToAxisDashedHorizontal.closedPath)
 
@@ -18666,6 +18760,9 @@ public struct Lucide {
 
     /// Banknote icon
     public static let banknote: LucideShape = LucideShape(combined: LucideIcon_Banknote.combinedPath, open: LucideIcon_Banknote.openPath, closed: LucideIcon_Banknote.closedPath)
+
+    /// Banknote Arrow Bend Up Left icon
+    public static let banknoteArrowBendUpLeft: LucideShape = LucideShape(combined: LucideIcon_BanknoteArrowBendUpLeft.combinedPath, open: LucideIcon_BanknoteArrowBendUpLeft.openPath, closed: LucideIcon_BanknoteArrowBendUpLeft.closedPath)
 
     /// Banknote Arrow Down icon
     public static let banknoteArrowDown: LucideShape = LucideShape(combined: LucideIcon_BanknoteArrowDown.combinedPath, open: LucideIcon_BanknoteArrowDown.openPath, closed: LucideIcon_BanknoteArrowDown.closedPath)
@@ -19915,6 +20012,9 @@ public struct Lucide {
     /// Closed Caption icon
     public static let closedCaption: LucideShape = LucideShape(combined: LucideIcon_ClosedCaption.combinedPath, open: LucideIcon_ClosedCaption.openPath, closed: LucideIcon_ClosedCaption.closedPath)
 
+    /// Clothes Iron icon
+    public static let clothesIron: LucideShape = LucideShape(combined: LucideIcon_ClothesIron.combinedPath, open: LucideIcon_ClothesIron.openPath, closed: LucideIcon_ClothesIron.closedPath)
+
     /// Cloud icon
     public static let cloud: LucideShape = LucideShape(combined: LucideIcon_Cloud.combinedPath, open: LucideIcon_Cloud.openPath, closed: LucideIcon_Cloud.closedPath)
 
@@ -20802,6 +20902,9 @@ public struct Lucide {
 
     /// Folder Network icon
     public static let folderNetwork: LucideShape = LucideShape(combined: LucideIcon_FolderNetwork.combinedPath, open: LucideIcon_FolderNetwork.openPath, closed: LucideIcon_FolderNetwork.closedPath)
+
+    /// Folder Off icon
+    public static let folderOff: LucideShape = LucideShape(combined: LucideIcon_FolderOff.combinedPath, open: LucideIcon_FolderOff.openPath, closed: LucideIcon_FolderOff.closedPath)
 
     /// Folder Open icon
     public static let folderOpen: LucideShape = LucideShape(combined: LucideIcon_FolderOpen.combinedPath, open: LucideIcon_FolderOpen.openPath, closed: LucideIcon_FolderOpen.closedPath)
@@ -21969,6 +22072,12 @@ public struct Lucide {
 
     /// Martini icon
     public static let martini: LucideShape = LucideShape(combined: LucideIcon_Martini.combinedPath, open: LucideIcon_Martini.openPath, closed: LucideIcon_Martini.closedPath)
+
+    /// Material Roll icon
+    public static let materialRoll: LucideShape = LucideShape(combined: LucideIcon_MaterialRoll.combinedPath, open: LucideIcon_MaterialRoll.openPath, closed: LucideIcon_MaterialRoll.closedPath)
+
+    /// Material Roll Off icon
+    public static let materialRollOff: LucideShape = LucideShape(combined: LucideIcon_MaterialRollOff.combinedPath, open: LucideIcon_MaterialRollOff.openPath, closed: LucideIcon_MaterialRollOff.closedPath)
 
     /// Maximize icon
     public static let maximize: LucideShape = LucideShape(combined: LucideIcon_Maximize.combinedPath, open: LucideIcon_Maximize.openPath, closed: LucideIcon_Maximize.closedPath)
@@ -23407,6 +23516,9 @@ public struct Lucide {
     /// Smartphone Charging icon
     public static let smartphoneCharging: LucideShape = LucideShape(combined: LucideIcon_SmartphoneCharging.combinedPath, open: LucideIcon_SmartphoneCharging.openPath, closed: LucideIcon_SmartphoneCharging.closedPath)
 
+    /// Smartphone Music icon
+    public static let smartphoneMusic: LucideShape = LucideShape(combined: LucideIcon_SmartphoneMusic.combinedPath, open: LucideIcon_SmartphoneMusic.openPath, closed: LucideIcon_SmartphoneMusic.closedPath)
+
     /// Smartphone Nfc icon
     public static let smartphoneNfc: LucideShape = LucideShape(combined: LucideIcon_SmartphoneNfc.combinedPath, open: LucideIcon_SmartphoneNfc.openPath, closed: LucideIcon_SmartphoneNfc.closedPath)
 
@@ -24190,6 +24302,9 @@ public struct Lucide {
     /// Text Initial icon
     public static let textInitial: LucideShape = LucideShape(combined: LucideIcon_TextInitial.combinedPath, open: LucideIcon_TextInitial.openPath, closed: LucideIcon_TextInitial.closedPath)
 
+    /// Text Margins icon
+    public static let textMargins: LucideShape = LucideShape(combined: LucideIcon_TextMargins.combinedPath, open: LucideIcon_TextMargins.openPath, closed: LucideIcon_TextMargins.closedPath)
+
     /// Text Pen icon
     public static let textPen: LucideShape = LucideShape(combined: LucideIcon_TextPen.combinedPath, open: LucideIcon_TextPen.openPath, closed: LucideIcon_TextPen.closedPath)
 
@@ -24681,6 +24796,21 @@ public struct Lucide {
 
     /// Warehouse icon
     public static let warehouse: LucideShape = LucideShape(combined: LucideIcon_Warehouse.combinedPath, open: LucideIcon_Warehouse.openPath, closed: LucideIcon_Warehouse.closedPath)
+
+    /// Warehouse Arrow Down icon
+    public static let warehouseArrowDown: LucideShape = LucideShape(combined: LucideIcon_WarehouseArrowDown.combinedPath, open: LucideIcon_WarehouseArrowDown.openPath, closed: LucideIcon_WarehouseArrowDown.closedPath)
+
+    /// Warehouse Arrow Up icon
+    public static let warehouseArrowUp: LucideShape = LucideShape(combined: LucideIcon_WarehouseArrowUp.combinedPath, open: LucideIcon_WarehouseArrowUp.openPath, closed: LucideIcon_WarehouseArrowUp.closedPath)
+
+    /// Warehouse Lock icon
+    public static let warehouseLock: LucideShape = LucideShape(combined: LucideIcon_WarehouseLock.combinedPath, open: LucideIcon_WarehouseLock.openPath, closed: LucideIcon_WarehouseLock.closedPath)
+
+    /// Warehouse Opened icon
+    public static let warehouseOpened: LucideShape = LucideShape(combined: LucideIcon_WarehouseOpened.combinedPath, open: LucideIcon_WarehouseOpened.openPath, closed: LucideIcon_WarehouseOpened.closedPath)
+
+    /// Warehouse Plug icon
+    public static let warehousePlug: LucideShape = LucideShape(combined: LucideIcon_WarehousePlug.combinedPath, open: LucideIcon_WarehousePlug.openPath, closed: LucideIcon_WarehousePlug.closedPath)
 
     /// Warehouse Waves icon
     public static let warehouseWaves: LucideShape = LucideShape(combined: LucideIcon_WarehouseWaves.combinedPath, open: LucideIcon_WarehouseWaves.openPath, closed: LucideIcon_WarehouseWaves.closedPath)
@@ -25982,10 +26112,10 @@ public struct LucideLab {
 /// Version information for LucideSwift
 public struct LucideVersions {
     /// The version of the LucideSwift library (from git tags)
-    public static let libraryVersion = "0.9.53"
+    public static let libraryVersion = "0.9.54"
     
     /// The version of upstream Lucide Icons bundled with this release
-    public static let lucideVersion = "1.97.0"
+    public static let lucideVersion = "1.98.0"
     
     /// The version of upstream Lucide Lab icons bundled with this release
     public static let lucideLabVersion = "34b6526d0a67bbe67b8a54b9b101018b1377ef28"
